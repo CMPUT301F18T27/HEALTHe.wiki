@@ -1,4 +1,6 @@
-**Task Basics**
+## **Task Basics**
+
+***
 
 **US 01.01.01**
 
@@ -28,7 +30,9 @@ As a patient, I want to delete a problem of mine.
 
 As a patient I want to add records (photos, locations, comments) to problems.
 
-**Record Details**
+## **Record Details**
+***
+
 
 **US 02.01.01**
 
