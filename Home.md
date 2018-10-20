@@ -1,9 +1,9 @@
 Welcome to the HEALTHe wiki!
 
 ## Reference Documentation
+1. [Project Problem Description](https://eclass.srv.ualberta.ca/mod/page/view.php?id=3186790)
+2. [User Stories](https://github.com/CMPUT301F18T27/HEALTHe/wiki/User-Stories)
 
-1. [User Stories](https://github.com/CMPUT301F18T27/HEALTHe/wiki/User-Stories)
-2. [Project Problem Description](https://eclass.srv.ualberta.ca/mod/page/view.php?id=3186790)
 
 ## Project Part 2
 1. [eClass Link](https://eclass.srv.ualberta.ca/mod/assign/view.php?id=3186793)
