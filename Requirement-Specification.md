@@ -13,11 +13,11 @@ As a patient, I want the maximum length of the task description to be at least 3
 **Use Case 1:**
 
 | Category      | Description   |
-| ------------- |:-------------:|
-| Participating Actors| Blank |
-| Goal      | blank      |
-| Trigger | blank      |
-| Precondition| blank      |
+| ------------- |-------------|
+| Participating Actors| Patient |
+| Goal      | Record problems to task     |
+| Trigger | Patient would like to record their health problems     |
+| Precondition| Patient knows the title for the task with maximum character length of 30, brief description of the task with maximum character length of 300, and date started of the task. |
 | Postcondition | blank      |
 | Flow | blank      |
 | Exception | blank      |
