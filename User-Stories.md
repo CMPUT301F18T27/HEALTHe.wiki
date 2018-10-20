@@ -1,7 +1,5 @@
 ## **Task Basics**
 
-***
-
 **US 01.01.01**
 
 As a patient I want to record my problems, each denoted with a title, date started, and a brief description.
@@ -31,8 +29,6 @@ As a patient, I want to delete a problem of mine.
 As a patient I want to add records (photos, locations, comments) to problems.
 
 ## **Record Details**
-***
-
 
 **US 02.01.01**
 
@@ -75,102 +71,102 @@ As a patient, I want some method of helping me take consistent photos, so that w
 As a patient, I need to have a slideshow mode whereby photo records of a problem can be browsed by clicking. So I could "animate” changes to a doctor.
 
 
-User Profile
+## User Profile
 
-US 03.01.01
+**US 03.01.01**
 As a patient, I want a profile with a unique userid and my contact information.
 
-US 03.01.02
+**US 03.01.02**
 As a patient, I want the minimum userid to be at least 8 characters.
 
-US 03.01.03
+**US 03.01.03**
 As a patient, I want the contact information to include an email address and a phone number.
 
-US 03.02.01
+**US 03.02.01**
 As a patient, I want to edit the contact information in my profile.
 
-US 03.03.01
+**US 03.03.01**
 As a patient or care provider, I want to, whenever a username is shown, be able to retrieve and see its corresponding contact information.
 
-Searching
+## Searching
 
-US 04.01.01
+**US 04.01.01**
 As a patient or care provider, I want to specify a set of keywords, and search for all problems or records that contains all the keywords.
 
-US 04.02.01
+**US 04.02.01**
 As a patient or care provider, I want to specify a set of keywords, and search for all problems or records that are near a particular Geo-location.
 
-US 04.02.01
+**US 04.02.01**
 As a patient or care provider, I want to specify a set of keywords, and search for all problems or records that are near a particular body-location.
 
-Patient Assigned
+## Patient Assigned
 
-US 06.01.01
+**US 06.01.01**
 As a care provider, I want to view a list of patients I am assigned to.
 
-Care Provider
+## Care Provider
 
-US 07.01.01
+**US 07.01.01**
 
 As a care provider, I want to add patients that I am assigned to.
 
-US 07.01.02
+**US 07.01.02**
 
 As a care provider, I want to want to browse my patients problems.
 
-US 07.01.03
+**US 07.01.03**
 
 As a care provider, I want to add comment records to my patients' problems
 
-Offline behavior
+## Offline behavior
 
-US 08.01.01
+**US 08.01.01**
 As a patient, I want to add or edit problems and records while off the network, and have these changes synchronized once I regain connectivity.
 
-Photographs
+## Photographs
 
-US 09.01.01
+**US 09.01.01**
 As a patient, I want to optionally attach one or more photographs as further viewable details to a record of mine.
 
-US 09.01.02 (added 2018-04-06)
+**US 09.01.02 (added 2018-04-06)**
 As a patient, I want the maximum number of photographs that can be attached to a record to be at least 10.
 
-US 09.02.01
+**US 09.02.01**
 As a patient or care provider, I want to view any attached photograph for a record.
 
-US 09.03.01
+**US 09.03.01**
 As a sys admin, I want each photograph to be under 65536 bytes in size.
 
-Geolocation and Maps
+## Geolocation and Maps
 
-US 10.01.01
+**US 10.01.01**
 As a patient, I want to specify a geo location on a map of a record.
 
-US 10.02.01
+**US 10.02.01**
 As a patient or provider, I want to view any geo location for a record, on a map.
 
-US 10.03.01
+**US 10.03.01**
 As a patient or care provider, I want to see a map of all records for a patient (that have locations).
 
-Body-locations
+## Body-locations
 
-US 11.01.01
+**US 11.01.01**
 
 As a patient, I want to upload at least front and back body-location photos so I may indicate where photo records were taken on my body.
 
-US 11.02.01
+**US 11.02.01**
 
 As a patient, body locations are effectively a reference to a body-location photo and a point location on the photo.
 
-US 11.03.01
+**US 11.03.01**
 
 As a patient, I should be able to have at least 2 body location pictures.
 
-US 11.04.01
+**US 11.04.01**
 
 As a patient, when I view a body location it should be a clear indicator of a point on a body-location picture.
 
-"Wow" Factor
+## "Wow" Factor
 
 Non-trivial, visible requirement(s) of your choice that fit with the app, on approval from your TA. This should be decided for the initial use cases.
 
