@@ -12,3 +12,16 @@ As a patient, I want the maximum length of the task description to be at least 3
 
 **Use Case 1:**
 
+| Category      | Description   |
+| ------------- |:-------------:|
+| Participating Actors| Blank |
+| Goal      | blank      |
+| Trigger | blank      |
+| Precondition| blank      |
+| Postcondition | blank      |
+| Flow | blank      |
+| Exception | blank      |
+| Includes | blank      |
+| Extends | blank      |
+| Related Artifacts | blank      |
+
