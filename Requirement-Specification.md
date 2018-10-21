@@ -86,6 +86,64 @@ As a patient, I want to delete a problem of mine.
 
 As a patient I want to add records (photos, locations, comments) to problems.
 
+**Use Case 5: Patient Adds Records to Problems**
+
+| Category      | Description   |
+| ------------- |-------------|
+| Participating Actors| Patient |
+| Goal      | Patient adds records to one (or more) of their problems |
+| Trigger | Patient would like to add records (photos, locations, comments) to problems |
+| Precondition| Patient must have at least one (or more) problem to add records to  |
+| Postcondition | Patient's adds record to one (or more) of their problem and changes are made to App Database |
+| Flow | 1. Patient selects a problem they would like to add record to<br/>2. App displays current detail of problem  <br/>3. Patient decides to add record (photos, locations, comments) <br/>4. App prompts patient to enter information regarding record. <br/>5. Patient enters information for the record <br/>6. App prompts patient to confirm the addition of records <br/>7. Patient confirms addition of records <br/>8. Application saves changes to database and displays added records to screen.
+| Exception | 1.1 Patient cancels the task <br/> 1.2 App's returns to view list <br/> 3.1 Patient cancels the task <br/>  3.2 Patient views detail about current problem prompting to add record <br/> 5.1 Patient enters invalid information <br/> 5.2 App displays error and prompts patient to enter valid information <br/> 8.1 App cannot save record to database and displays error message <br/> 8.2 App shows detail of problem and records|
+| Includes | blank      |
+| Extends | Use Case 2: Patient views their problems      |
+| Related Artifacts | ElasticSearch      |
+
+**Record Details**
+***
+
+**US 02.01.01**
+
+As a patient or care provider, I want to view all the records for a given problem, including its title, description, photo, etc.
+
+**US 02.02.01**
+
+As a patient, I want to add records to problems.
+
+**US 02.03.01**
+
+As a patient, records can have a geo-location.
+
+**US 02.04.01**
+
+As a patient, records can have a body location.
+
+**US 02.05.01**
+
+As a patient, records can have a title and comment.
+
+**US 02.06.01**
+
+As a patient, records can have a photo.
+
+**US 02.07.01**
+
+As care provider, I want to add new comment records to a problem for my patients.
+
+**US 02.08.01**
+
+As a patient, records have a timestamp.
+
+**US 02.09.01**
+
+As a patient, I want some method of helping me take consistent photos, so that when I show the doctor any progression such as the growth of a mole is evident.
+
+**US 02.10.01**
+
+As a patient, I need to have a slideshow mode whereby photo records of a problem can be browsed by clicking. So I could "animate” changes to a doctor.
+
 **US 04.01.01**
 
 As a patient or care provider, I want to specify a set of keywords, and search for all problems or records that contains all the keywords
