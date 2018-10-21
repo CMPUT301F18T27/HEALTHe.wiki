@@ -148,7 +148,7 @@ As a patient, records can have a photo.
 
 As care provider, I want to add new comment records to a problem for my patients.
 
-**Use Case: Care Provider Adds Comments to Records**
+**Use Case 7: Care Provider Adds Comments to Records**
 
 | Category      | Description   |
 | ------------- |-------------|
@@ -171,7 +171,7 @@ As a patient, records have a timestamp.
 
 As a patient, I want some method of helping me take consistent photos, so that when I show the doctor any progression such as the growth of a mole is evident.
 
-**Use Case: Patient assisted with photo**
+**Use Case 8: Patient assisted with photo**
 
 | Category      | Description   |
 | ------------- |-------------|
@@ -190,7 +190,7 @@ As a patient, I want some method of helping me take consistent photos, so that w
 
 As a patient, I need to have a slideshow mode whereby photo records of a problem can be browsed by clicking. So I could "animate” changes to a doctor.
 
-**Use Case: Patient assisted with photo**
+**Use Case 9: Patient assisted with photo**
 
 | Category      | Description   |
 | ------------- |-------------|
@@ -213,7 +213,7 @@ As a patient, I need to have a slideshow mode whereby photo records of a problem
 
 **US 03.01.03** As a patient, I want the contact information to include an email address and a phone number.
 
-**Use Case: Patient creates profile**
+**Use Case 10: Patient creates profile**
 
 | Category      | Description   |
 | ------------- |-------------|
@@ -232,7 +232,7 @@ As a patient, I need to have a slideshow mode whereby photo records of a problem
 **US 03.02.01** As a patient, I want to edit the contact information in my profile.
 
 
-**Use Case: Patient edits profile**
+**Use Case 11: Patient edits profile**
 
 | Category      | Description   |
 | ------------- |-------------|
@@ -249,7 +249,7 @@ As a patient, I need to have a slideshow mode whereby photo records of a problem
 
 **US 03.03.01** As a patient or care provider, I want to, whenever a username is shown, be able to retrieve and see its corresponding contact information.
 
-**Use Case: Get Contact Information**
+**Use Case 12: Get Contact Information**
 
 | Category      | Description   |
 | ------------- |-------------|
@@ -279,7 +279,7 @@ As a patient or care provider, I want to specify a set of keywords, and search f
 As a patient or care provider, I want to specify a set of keywords, and search for all problems or records that are near a particular body-location.
 
 
-
+**Use Case 13: Get Search Results**
 
 | Category      | Description   |
 | ------------- |-------------|
@@ -314,7 +314,7 @@ As a care provider, I want to want to browse my patients problems.
 
 As a care provider, I want to add comment records to my patients' problems
 
-
+**Use Case 14: Get Patients For Care Provider**
 
 
 | Category      | Description   |
@@ -337,7 +337,7 @@ As a care provider, I want to add comment records to my patients' problems
 As a patient, I want to add or edit problems and records while off the network, and have these changes synchronized once I regain connectivity.
 
 
-
+**Use Case 15: Add/Edit Record While Offline**
 
 | Category      | Description   |
 | ------------- |-------------|
@@ -368,15 +368,15 @@ As a patient, I want the maximum number of photographs that can be attached to a
 As a sys admin, I want each photograph to be under 65536 bytes in size.
 
 
-**Use Case 15: Patient adds photos to record**
+**Use Case 16: Patient Adds Photos to Record**
 
 
 | Category      | Description   |
 | ------------- |-------------|
 | Participating Actors| Patient |
 | Goal      | Allow patient to attach one or more photos (up to maximum of 10) to one of their records and compress photos to under 65536 bytes in size |
-| Trigger | Patient selects to add photos to a record |
-| Precondition| The patient has photos to attach and the patient has selected to add a record to one of their problems from Use Case 5 |
+| Trigger | Patient selects to add photos to a record while creating a new record|
+| Precondition| The patient has photos to attach |
 | Postcondition | Patient adds one or more photos to their chosen record and the app database is updated  |
 | Flow | 1. Patient selects to add photos to record <br/>2. System shows a screen in which the patient is able to select photos to add to record <br/>3. The patient finalizes their choice of photos <br/>4. The system returns to the previous screen, compresses the photos to under 65536 bytes in size , associates the photos to the record and updates the app database |
 | Exception |2.1 The patient cancels the task <br/>2.2 System returns to the previous view. <br/>4.1 Patient selected no photos or more the maximum allowed <br/>4.2 The system adds no photos and if too many photos were selected, informs user they have selected more the maximum allowed number of photos   |
@@ -390,7 +390,7 @@ As a sys admin, I want each photograph to be under 65536 bytes in size.
 As a patient or care provider, I want to view any attached photograph for a record.
 
 
-**Use Case 16: View photo attached to record**
+**Use Case 17: View Photo Attached to Record**
 
 | Category      | Description   |
 | ------------- |-------------|
@@ -413,7 +413,7 @@ As a patient or care provider, I want to view any attached photograph for a reco
 As a patient, I want to specify a geo location on a map of a record.
 
 
-**Use Case 17: Add geo location to record**
+**Use Case 18: Add Geo Location to Record**
 
 | Category      | Description   |
 | ------------- |-------------|
@@ -438,7 +438,7 @@ As a patient or provider, I want to view any geo location for a record, on a map
 As a patient or care provider, I want to see a map of all records for a patient (that have locations).
 
 
-**Use Case 18: View record geo location**
+**Use Case 19: View Record Geo Location**
 
 | Category      | Description   |
 | ------------- |-------------|
@@ -469,7 +469,7 @@ As a patient, body locations are effectively a reference to a body-location phot
 As a patient, I should be able to have at least 2 body location pictures.
 
 
-**Use Case 19: Add body location**
+**Use Case 20: Add Body Location**
 
 | Category      | Description   |
 | ------------- |-------------|
@@ -490,7 +490,7 @@ As a patient, I should be able to have at least 2 body location pictures.
 As a patient, when I view a body location it should be a clear indicator of a point on a body-location picture.
 
 
-**Use Case 20: View body location**
+**Use Case 21: View Body Location**
 
 | Category      | Description   |
 | ------------- |-------------|
