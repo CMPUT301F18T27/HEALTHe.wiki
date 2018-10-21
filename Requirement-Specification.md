@@ -86,27 +86,28 @@ As a patient, I want to delete a problem of mine.
 
 As a patient I want to add records (photos, locations, comments) to problems.
 
-**Use Case 5: Patient Adds Records to Problems**
 
-| Category      | Description   |
-| ------------- |-------------|
-| Participating Actors| Patient |
-| Goal      | Patient adds records to one (or more) of their problems |
-| Trigger | Patient would like to add records (photos, locations, comments) to problems |
-| Precondition| Patient must have at least one (or more) problem to add records to  |
-| Postcondition | Patient's adds record to one (or more) of their problem and changes are made to App Database |
-| Flow | 1. Patient selects a problem they would like to add record to<br/>2. App displays current detail of problem  <br/>3. Patient decides to add record (photos, locations, comments) <br/>4. App prompts patient to enter information regarding record. <br/>5. Patient enters information for the record <br/>6. App prompts patient to confirm the addition of records <br/>7. Patient confirms addition of records <br/>8. Application saves changes to database and displays added records to screen.
-| Exception | 1.1 Patient cancels the task <br/> 1.2 App's returns to view list <br/> 3.1 Patient cancels the task <br/>  3.2 Patient views detail about current problem prompting to add record <br/> 5.1 Patient enters invalid information <br/> 5.2 App displays error and prompts patient to enter valid information <br/> 8.1 App cannot save record to database and displays error message <br/> 8.2 App shows detail of problem and records|
-| Includes | blank      |
-| Extends | Use Case 2: Patient views their problems      |
-| Related Artifacts | ElasticSearch      |
 
-**Record Details**
-***
+## **Record Details**
 
 **US 02.01.01**
 
 As a patient or care provider, I want to view all the records for a given problem, including its title, description, photo, etc.
+
+**Use Case 6: Patient or Care Provider views records**
+
+| Category      | Description   |
+| ------------- |-------------|
+| Participating Actors| Patient or Care Provider|
+| Goal      | Participating Actors views all record for a given problem, including its title, description, photo, etc. |
+| Trigger | Participating Actors would like to view all record for a problem  |
+| Precondition| Patient must have at least one record for the problem |
+| Postcondition | Application displays all the records for a given problem, including its title, description, photo, etc.|
+| Flow | 1. Patient selects a problem they would like to view <br/>2. App displays records for the problem 
+| Exception | 1.1 There are no records to be displayed|
+| Includes | blank|
+| Extends | blank|
+| Related Artifacts | ElasticSearch|
 
 **US 02.02.01**
 
@@ -128,9 +129,39 @@ As a patient, records can have a title and comment.
 
 As a patient, records can have a photo.
 
+**Use Case 5: Patient Adds Records to Problems**
+
+| Category      | Description   |
+| ------------- |-------------|
+| Participating Actors| Patient |
+| Goal      | Patient adds records to one (or more) of their problems |
+| Trigger | Patient would like to add records (photos, locations, comments) to problems |
+| Precondition| Patient must have at least one (or more) problem to add records to  |
+| Postcondition | Patient's adds record to one (or more) of their problem and changes are made to App Database |
+| Flow | 1. Patient selects a problem they would like to add record to<br/>2. App displays current detail of problem  <br/>3. Patient decides to add record (photos, locations, comments) <br/>4. App prompts patient to enter information regarding record. <br/>5. Patient enters information for the record <br/>6. App prompts patient to confirm the addition of records <br/>7. Patient confirms addition of records <br/>8. Application saves changes to database and displays added records to screen with timestamp.
+| Exception | 1.1 Patient cancels the task <br/> 1.2 App's returns to view list <br/> 3.1 Patient cancels the task <br/>  3.2 Patient views detail about current problem prompting to add record <br/> 5.1 Patient enters invalid information <br/> 5.2 App displays error and prompts patient to enter valid information <br/> 8.1 App cannot save record to database and displays error message <br/> 8.2 App shows detail of problem and records|
+| Includes | blank      |
+| Extends | Use Case 2: Patient views their problems      |
+| Related Artifacts | ElasticSearch      |
+
 **US 02.07.01**
 
 As care provider, I want to add new comment records to a problem for my patients.
+
+**Use Case: Care Provider Adds Comments to Records**
+
+| Category      | Description   |
+| ------------- |-------------|
+| Participating Actors| Care Provider |
+| Goal | Care Provider's comment records is added to Patient's problem|
+| Trigger | Care Provider would like to add new comment records to a problem for my patients |
+| Precondition| Patient must have at least one (or more) problem to add records to|
+| Postcondition | Care Provider's comment records are added to App Database |
+| Flow | 1. Care Provider selects a problem they would like to add comment record to <br/> 2. Care Provider enters comments <br/> 3. Care Provider is prompted for confirmation to add comments records to problems <br/> 4. Care Provider confirms <br/> 5. App saves comment records to database and displays current records of Patient's problem
+| Exception | 3.1  Care Provider cancels the task <br/> 5. App cannot save comment records to database and display message is shown
+| Includes | blank      |
+| Extends | Use Case :  Patient or Care Provider views records      |
+| Related Artifacts | ElasticSearch      |
 
 **US 02.08.01**
 
@@ -140,9 +171,51 @@ As a patient, records have a timestamp.
 
 As a patient, I want some method of helping me take consistent photos, so that when I show the doctor any progression such as the growth of a mole is evident.
 
+**Use Case: Patient assisted with photo**
+
+| Category      | Description   |
+| ------------- |-------------|
+| Participating Actors| Patient |
+| Goal | Patient is assisted with taking consistent photos|
+| Trigger | Patient needs help with taking consistent photos |
+| Precondition| Patient must have at least one (or more) problem to add records to|
+| Postcondition | Patient receives help for taking photos|
+| Flow | 1. Care Provider wants to add photos to record <br/> 2. Application displays instruction and/or picture of how to take photos  <br/> 3. Patient submits photo <br/> 4. Application prompts patient to confirm photo <br/> 5. Patient confirms <br/> 6. Application saves photo in database  
+| Exception | 4.1  Patient cancels and photo is not added <br/> 6.1 Application does not save photo in database <br/> 
+| Includes | blank      |
+| Extends | Use Case :  Patient or Care Provider views records      |
+| Related Artifacts | ElasticSearch      |
+
 **US 02.10.01**
 
 As a patient, I need to have a slideshow mode whereby photo records of a problem can be browsed by clicking. So I could "animate” changes to a doctor.
+
+**Use Case: Patient assisted with photo**
+
+| Category      | Description   |
+| ------------- |-------------|
+| Participating Actors| Patient |
+| Goal | Patient shows slideshow mode of all photos records regarding a problem |
+| Trigger | Patient wants to show slideshow mode of photo records regarding a problem |
+| Precondition| Patient must have at least one photo record for the problem|
+| Postcondition | Slideshow mode with all photo records for problem is displayed on screen|
+| Flow | 1. Patient selects slideshow mode to display all photo records <br/>2. Application displays photo in slideshow mode on screen
+| Exception | 1.1  Patient has no photo to be displayed
+| Includes | blank      |
+| Extends | Use Case :  Patient or Care Provider views records      |
+| Related Artifacts | ElasticSearch      |
+
+## **User Profile**
+
+**US 03.01.01** As a patient, I want a profile with a unique userid and my contact information.
+
+**US 03.01.02** As a patient, I want the minimum userid to be at least 8 characters.
+
+**US 03.01.03** As a patient, I want the contact information to include an email address and a phone number.
+
+**US 03.02.01** As a patient, I want to edit the contact information in my profile.
+
+**US 03.03.01** As a patient or care provider, I want to, whenever a username is shown, be able to retrieve and see its corresponding contact information.
 
 **US 04.01.01**
 
@@ -231,3 +304,4 @@ As a patient, I want to add or edit problems and records while off the network, 
 | Includes | blank      |
 | Extends | blank      |
 | Related Artifacts | GSON, Elastic search   |
+***
