@@ -479,7 +479,7 @@ As a patient, I should be able to have at least 2 body location pictures.
 | Precondition| The patient is creating a record and has pictures for body location |
 | Postcondition | The record will be updated with body location pictures  |
 | Flow | 1. Patient selects whether they are uploading a front or back photo <br/>2. System displays a view allowing the patient to select a picture for upload <br/>3. Patient selects a picture for upload <br/>4. The system displays the photo to the user and allows them so indicate the exact location on the body location picture <br/>5. The user indicates the exact location on the photo and confirms the upload <br/>6. The body location is added to the record, the database gets updated the system returns to the create record view|
-| Exception |2.1 Patient does not select an image <br/>1.2 The system returns to the create record view and does not add a body location image <br/>5.1 The patient does not indicate an exact body location point on the image <br/>5.2 The system does not allow the patient to upload the file until they indicate a loction on the image|
+| Exception |2.1 Patient does not select an image <br/>2.2 The system returns to the create record view and does not add a body location image <br/>5.1 The patient does not indicate an exact body location point on the image <br/>5.2 The system does not allow the patient to upload the file until they indicate a loction on the image|
 | Includes | blank      |
 | Extends | Patient Adds Records to Problems    |
 | Related Artifacts | GSON  |
@@ -500,7 +500,7 @@ As a patient, when I view a body location it should be a clear indicator of a po
 | Precondition| The record has body location pictures |
 | Postcondition | A body location picture will be displayed in full size  |
 | Flow | 1. Patient selects to view body location pictures <br/>2. System displays a view listing all body location pictures and whether they are front or back photos <br/>3. Patient selects a body location picture for viewing <br/>4. The system displays the photo to the user with the exact body location chosen by the user upon upload indicated clearly |
-| Exception |2.1 There are no body location photos to be displayed <br/>1.2 The system displays an empty list |
+| Exception |2.1 There are no body location photos to be displayed <br/>2.2 The system displays an empty list |
 | Includes | blank      |
 | Extends | Patient or Care Provider views records    |
 | Related Artifacts | GSON  |
