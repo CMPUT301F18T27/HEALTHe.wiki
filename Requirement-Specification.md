@@ -60,19 +60,19 @@ As a patient or care provider, I want to specify a set of keywords, and search f
 
 
 
-US 06.01.01
+**US 06.01.01**
 
 As a care provider, I want to view a list of patients I am assigned to.
 
-US 07.01.01
+**US 07.01.01**
 
 As a care provider, I want to add patients that I am assigned to.
 
-US 07.01.02
+**US 07.01.02**
 
 As a care provider, I want to want to browse my patients problems.
 
-US 07.01.03
+**US 07.01.03**
 
 As a care provider, I want to add comment records to my patients' problems
 
