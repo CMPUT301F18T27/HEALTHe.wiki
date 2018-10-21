@@ -190,7 +190,7 @@ As a patient, I want some method of helping me take consistent photos, so that w
 
 As a patient, I need to have a slideshow mode whereby photo records of a problem can be browsed by clicking. So I could "animate” changes to a doctor.
 
-**Use Case 9: Patient assisted with photo**
+**Use Case 9: Slideshow of Photos**
 
 | Category      | Description   |
 | ------------- |-------------|
