@@ -351,4 +351,157 @@ As a patient, I want to add or edit problems and records while off the network, 
 | Includes | blank      |
 | Extends | blank      |
 | Related Artifacts | GSON, Elastic search   |
+
+
+## **Photographs**
+
+**US 09.01.01**
+
+As a patient, I want to optionally attach one or more photographs as further viewable details to a record of mine.
+
+**US 09.01.02**
+
+As a patient, I want the maximum number of photographs that can be attached to a record to be at least 10.
+
+**US 09.03.01**
+
+As a sys admin, I want each photograph to be under 65536 bytes in size.
+
+
+**Use Case 15: Patient adds photos to record**
+
+
+| Category      | Description   |
+| ------------- |-------------|
+| Participating Actors| Patient |
+| Goal      | Allow patient to attach one or more photos (up to maximum of 10) to one of their records and compress photos to under 65536 bytes in size |
+| Trigger | Patient selects to add photos to a record |
+| Precondition| The patient has photos to attach and the patient has selected to add a record to one of their problems from Use Case 5 |
+| Postcondition | Patient adds one or more photos to their chosen record and the app database is updated  |
+| Flow | 1. Patient selects to add photos to record <br/>2. System shows a screen in which the patient is able to select photos to add to record <br/>3. The patient finalizes their choice of photos <br/>4. The system returns to the previous screen, compresses the photos to under 65536 bytes in size , associates the photos to the record and updates the app database |
+| Exception |2.1 The patient cancels the task <br/>2.2 System returns to the previous view. <br/>4.1 Patient selected no photos or more the maximum allowed <br/>4.2 The system adds no photos and if too many photos were selected, informs user they have selected more the maximum allowed number of photos   |
+| Includes | blank      |
+| Extends | Patient Adds Records to Problems     |
+| Related Artifacts | GSON   |
+
+
+**US 09.02.01**
+
+As a patient or care provider, I want to view any attached photograph for a record.
+
+
+**Use Case 16: View photo attached to record**
+
+| Category      | Description   |
+| ------------- |-------------|
+| Participating Actors| Patient, Care Provider |
+| Goal      | Allow patient and Care Provider to view a photo associated with a record |
+| Trigger | Patient/Care Provider selects to see photos associated with current record |
+| Precondition| The record has photos associated with it |
+| Postcondition | The selected photo is displayed on screen in full size  |
+| Flow | 1. Patient/Care Provider selects to view photos in a record <br/>2. System shows a screen which lists all the photos associated with the record <br/>3. Patient/Care provider selects one photo for viewing <br/>4. The system shows the selected photo in full size  |
+| Exception |2.1 There are no photos associated with the record <br/>2.2 The system displays no photos in the list  |
+| Includes | blank      |
+| Extends | Patient or Care Provider views records    |
+| Related Artifacts | GSON  |
+
+
+## **Geolocation and Maps**
+
+**US 10.01.01**
+
+As a patient, I want to specify a geo location on a map of a record.
+
+
+**Use Case 17: Add geo location to record**
+
+| Category      | Description   |
+| ------------- |-------------|
+| Participating Actors| Patient |
+| Goal      | Allow patient to specify the geo location of a record |
+| Trigger | Patient selects to specify the geo location of a record while adding a new record|
+| Precondition| The patient knows the geo location to add and a new record is being created |
+| Postcondition | The geo location is added to the record  |
+| Flow | 1. Patient selects to add a geo location <br/>2. System shows a map screen that allows the user to specify the geo desired location of the record <br/>3. Patient selects and confirms the geo location on the map <br/>4. The system returns to the previous view, associates the geo-location to the record and updates the app database |
+| Exception |3.1 User does not select a geo-location <br/>3.2 The system does not add a geolocation to the record  |
+| Includes | blank      |
+| Extends | Patient Adds Records to Problems    |
+| Related Artifacts | GSON  |
+
+
+**US US 10.02.01**
+
+As a patient or provider, I want to view any geo location for a record, on a map.
+
+**US 10.03.01**
+
+As a patient or care provider, I want to see a map of all records for a patient (that have locations).
+
+
+**Use Case 18: View record geo location**
+
+| Category      | Description   |
+| ------------- |-------------|
+| Participating Actors| Patient/Care Provider |
+| Goal      | Allow Patient/Care Provider to view the geo location of a record with the option to view all record geo-locations associated with a patient |
+| Trigger | Patient/Care Provider selects to view the geo location of a record while viewing a record|
+| Precondition| The record has an attached geo location |
+| Postcondition | The geo location is shown on a map  |
+| Flow | 1. Patient/Care Provider selects to view a geo location <br/>2. System shows a map screen centered around the indicated geo location with an option to view all geo locations for the patient <br/>3. Patient/Care Provider select to view all geo locations <br/>4. The system updates the map screen to show all geo locations |
+| Exception |1.1 There is no geo location <br/>1.2 The system warns there is no geolocation and does not display the map <br/>2.1 There is only one geo location recored in total for the patient <br/>2.2 The option to display all geo locations is removed|
+| Includes | blank      |
+| Extends | Patient or Care Provider views records    |
+| Related Artifacts | GSON  |
+
+
+## **Body-locations**
+
+**US 11.01.01**
+
+As a patient, I want to upload at least front and back body-location photos so I may indicate where photo records were taken on my body.
+
+**US 11.02.01**
+
+As a patient, body locations are effectively a reference to a body-location photo and a point location on the photo.
+
+**US 11.03.01**
+
+As a patient, I should be able to have at least 2 body location pictures.
+
+
+**Use Case 19: Add body location**
+
+| Category      | Description   |
+| ------------- |-------------|
+| Participating Actors| Patient |
+| Goal      | Allow Patient to upload body location pictures indicated as either front or back with the exact location marked on the photo |
+| Trigger | Patient selects to add a body location while creating a record|
+| Precondition| The patient is creating a record and has pictures for body location |
+| Postcondition | The record will be updated with body location pictures  |
+| Flow | 1. Patient selects whether they are uploading a front or back photo <br/>2. System displays a view allowing the patient to select a picture for upload <br/>3. Patient selects a picture for upload <br/>4. The system displays the photo to the user and allows them so indicate the exact location on the body location picture <br/>5. The user indicates the exact location on the photo and confirms the upload <br/>6. The body location is added to the record, the database gets updated the system returns to the create record view|
+| Exception |2.1 Patient does not select an image <br/>1.2 The system returns to the create record view and does not add a body location image <br/>5.1 The patient does not indicate an exact body location point on the image <br/>5.2 The system does not allow the patient to upload the file until they indicate a loction on the image|
+| Includes | blank      |
+| Extends | Patient Adds Records to Problems    |
+| Related Artifacts | GSON  |
+
+
+**US 11.04.01**
+
+As a patient, when I view a body location it should be a clear indicator of a point on a body-location picture.
+
+
+**Use Case 20: View body location**
+
+| Category      | Description   |
+| ------------- |-------------|
+| Participating Actors| Patient |
+| Goal      | Allow Patient to view body location pictures with a clear indicator point for the exact location on the picture |
+| Trigger | Patient selects to view body location while viewing a record|
+| Precondition| The record has body location pictures |
+| Postcondition | A body location picture will be displayed in full size  |
+| Flow | 1. Patient selects to view body location pictures <br/>2. System displays a view listing all body location pictures and whether they are front or back photos <br/>3. Patient selects a body location picture for viewing <br/>4. The system displays the photo to the user with the exact body location chosen by the user upon upload indicated clearly |
+| Exception |2.1 There are no body location photos to be displayed <br/>1.2 The system displays an empty list |
+| Includes | blank      |
+| Extends | Patient or Care Provider views records    |
+| Related Artifacts | GSON  |
 ***
