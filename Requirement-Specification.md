@@ -27,11 +27,16 @@ As a patient, I want the maximum length of the task description to be at least 3
 
 
 **US 04.01.01**
+
 As a patient or care provider, I want to specify a set of keywords, and search for all problems or records that contains all the keywords
+
 **US 04.02.01**
- As a patient or care provider, I want to specify a set of keywords, and search for all problems or records that are near a particular Geo-location.
+ 
+As a patient or care provider, I want to specify a set of keywords, and search for all problems or records that are near a particular Geo-location.
+
 **US 04.02.01**
- As a patient or care provider, I want to specify a set of keywords, and search for all problems or records that are near a particular body-location.
+ 
+As a patient or care provider, I want to specify a set of keywords, and search for all problems or records that are near a particular body-location.
 
 
 
