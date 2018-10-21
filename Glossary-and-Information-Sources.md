@@ -26,6 +26,6 @@
 
 # External Sources
 
-https://www.merriam-webster.com/dictionary/problem
-https://www.merriam-webster.com/dictionary/storyboard
-https://www.merriam-webster.com/dictionary/user
+* https://www.merriam-webster.com/dictionary/problem
+* https://www.merriam-webster.com/dictionary/storyboard
+* https://www.merriam-webster.com/dictionary/user
