@@ -56,3 +56,39 @@ As a patient or care provider, I want to specify a set of keywords, and search f
 | Extends | blank      |
 | Related Artifacts | Elastic Search    |
 
+
+
+
+
+US 06.01.01
+
+As a care provider, I want to view a list of patients I am assigned to.
+
+US 07.01.01
+
+As a care provider, I want to add patients that I am assigned to.
+
+US 07.01.02
+
+As a care provider, I want to want to browse my patients problems.
+
+US 07.01.03
+
+As a care provider, I want to add comment records to my patients' problems
+
+
+
+
+| Category      | Description   |
+| ------------- |-------------|
+| Participating Actors| Care Provider |
+| Goal      | To allow the care provider to see a list of all the patients they are assigned to, as well as add, browse patient problems and add comments to the record of said patients problems.  |
+| Trigger | The care provider presses a button called “Active Patients” |
+| Precondition| The care provider is already logged into the app  |
+| Postcondition | The app displays a list of the care providers active patients   |
+| Flow | 1. System displays a button called “Active patients”<br/>2. User presses the “Active patients” button. <br/>3. System searches database for the care providers patient list and displays the correct patients for the care provider as well as a back button and an “add patient” button.<br/>4.User presses the back button which returns them to the home page.  |
+| Exception | 3.1 Care provider clicks on a patient in the list<br/>3.1.2 System grabs that patients data from the database and provides the data to the care provider. I.E all of the patients problems.<br/>3.1.3  User clicks on one of the patients problems<br/>3.1.4 System displays relevant information to the care provider and an “add comment” button<br/>3.1.5 Care provider presses the “add comment” button.<br/>3.1.6 Systems displays an alert box that allows the user to add a comment and a submit button.<br/>3.1.7 Care provider writes a comment and presses submit<br/>3.1.8 System saves the updated information to the database<br/>3.1.9 Care provider presses back buttons until home page is reached.<br/>3.2 Care provider presses “add patient” button<br/>3.2.1 System asks user for the patient information and displays a submit button<br/>3.2.2 System saves the new information to the database and sends the user back to the active patients page.     |
+| Includes | blank      |
+| Extends | blank      |
+| Related Artifacts | GSON    |
+
