@@ -25,3 +25,27 @@ As a patient, I want the maximum length of the task description to be at least 3
 | Extends | blank      |
 | Related Artifacts | ElasticSearch      |
 
+
+**US 04.01.01**
+As a patient or care provider, I want to specify a set of keywords, and search for all problems or records that contains all the keywords
+**US 04.02.01**
+ As a patient or care provider, I want to specify a set of keywords, and search for all problems or records that are near a particular Geo-location.
+**US 04.02.01**
+ As a patient or care provider, I want to specify a set of keywords, and search for all problems or records that are near a particular body-location.
+
+
+
+
+| Category      | Description   |
+| ------------- |-------------|
+| Participating Actors| Patient/Care Provider |
+| Goal      | To provide proper search results for the patient or care provider  |
+| Trigger | Patient or care provider presses the specified search button  |
+| Precondition| Patient and care provider know what key words they would like to search. They are within the search activity already.  |
+| Postcondition | The app returns the desired search results to the user.    |
+| Flow | 1. System displays a text bar to put in keywords and 3 buttons, each to deal with each one of the specific searches.<br/>2. User puts in keywords and presses desired search. <br/>3. System searches databases for desired information and displays the information and a back button.<br/>4.User presses the back button which returns them to the search page.  |
+| Exception | 2.1 User presses the problems and records search button<br/>2.1.1 System continues to 3<br/>2.2 User presses the Geo-location search<br/>2.2.1 System continues to 3<br/>2.3 User presses body-location search<br/>2.3.1 System continues to 3<br/>3.1 User clicks on a specific problem or record<br/>3.1.1 System shows the information that comes with that record or problem    |
+| Includes | blank      |
+| Extends | blank      |
+| Related Artifacts | Elastic Search    |
+
