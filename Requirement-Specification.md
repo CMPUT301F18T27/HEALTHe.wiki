@@ -32,10 +32,12 @@ As a patient or care provider, I want to specify a set of keywords, and search f
 
 **US 04.02.01**
  
+
 As a patient or care provider, I want to specify a set of keywords, and search for all problems or records that are near a particular Geo-location.
 
 **US 04.02.01**
  
+
 As a patient or care provider, I want to specify a set of keywords, and search for all problems or records that are near a particular body-location.
 
 
