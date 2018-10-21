@@ -92,3 +92,24 @@ As a care provider, I want to add comment records to my patients' problems
 | Extends | blank      |
 | Related Artifacts | GSON    |
 
+
+
+**US 08.01.01**
+
+As a patient, I want to add or edit problems and records while off the network, and have these changes synchronized once I regain connectivity.
+
+
+
+
+| Category      | Description   |
+| ------------- |-------------|
+| Participating Actors| Care Provider/Patient |
+| Goal      | To allow the care provider and patient to update problems and records even when they are not connected to the network |
+| Trigger | The care provider presses the update records or problems button |
+| Precondition| The care provider and patient are already on the specified page in which the update buttons are located  |
+| Postcondition | The app save the information to internal storage to be updated once connectivity is achieved |
+| Flow | 1. System displays a button called “Update records” or “Update problem” depending on whether you are the patient or care provider.<br/>2. User presses the button to which they are being shown. <br/>3. System shows a screen to which the patient or care provider are able to update records or problems.<br/>4.The patient and care provider update all the necessary information needed.<br/>5. System saves the updated information to internal storage.<br/>6. User reaches a place where their device has reached connectivity.<br/>7. System connects and updates the necessary information corresponding to which problem or records were updated while disconnected.   |
+| Exception |4.1 The user updates a record that does not match any current records or problems.<br/>7.1 System tells user that the corresponding update does not match any active problems and states it has saved as a new problem or record and to delete it if that was unwanted.    |
+| Includes | blank      |
+| Extends | blank      |
+| Related Artifacts | GSON, Elastic search   |
