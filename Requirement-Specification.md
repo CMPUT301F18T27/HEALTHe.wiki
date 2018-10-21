@@ -403,7 +403,7 @@ As a patient or care provider, I want to view any attached photograph for a reco
 | Exception |2.1 There are no photos associated with the record <br/>2.2 The system displays no photos in the list  |
 | Includes | blank      |
 | Extends | Patient or Care Provider views records    |
-| Related Artifacts | GSON  |
+| Related Artifacts | blank  |
 
 
 ## **Geolocation and Maps**
@@ -451,7 +451,7 @@ As a patient or care provider, I want to see a map of all records for a patient 
 | Exception |1.1 There is no geo location <br/>1.2 The system warns there is no geolocation and does not display the map <br/>2.1 There is only one geo location recored in total for the patient <br/>2.2 The option to display all geo locations is removed|
 | Includes | blank      |
 | Extends | Patient or Care Provider views records    |
-| Related Artifacts | GSON  |
+| Related Artifacts | blank  |
 
 
 ## **Body-locations**
@@ -503,5 +503,5 @@ As a patient, when I view a body location it should be a clear indicator of a po
 | Exception |2.1 There are no body location photos to be displayed <br/>2.2 The system displays an empty list |
 | Includes | blank      |
 | Extends | Patient or Care Provider views records    |
-| Related Artifacts | GSON  |
+| Related Artifacts | blank  |
 ***
