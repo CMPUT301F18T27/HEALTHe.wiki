@@ -10,7 +10,7 @@ As a patient, I want the maximum length of the task title to be at least 30 char
 
 As a patient, I want the maximum length of the task description to be at least 300 characters.
 
-**Use Case 1:**
+**Use Case 1: Patient Adds a Problem**
 
 | Category      | Description   |
 | ------------- |-------------|
@@ -25,6 +25,66 @@ As a patient, I want the maximum length of the task description to be at least 3
 | Extends | blank      |
 | Related Artifacts | ElasticSearch      |
 
+**US 01.02.01**
+
+As a patient, I want to view a list of my problems, with their titles, dates, and number of records.
+
+**Use Case 2: Patient Views Their Problem**
+
+| Category      | Description   |
+| ------------- |-------------|
+| Participating Actors| Patient |
+| Goal      | Patient views their list of problems with titles, dates, and number of records. |
+| Trigger | Patient would like to view their list of health problems |
+| Precondition| Patient must have recorded at least one problem to be viewed |
+| Postcondition | Patient is able to view all their recorded problems |
+| Flow | 1. Patient request view of all their recorded problem from the app<br/>2. App request the patient information from the App's database <br/>3. App shows the patient a list of all their problems with titles, dates, and number of records.
+| Exception | 3.1 If the patient has not recorded any problem then there is nothing displayed  |
+| Includes | blank      |
+| Extends | blank      |
+| Related Artifacts | ElasticSearch      |
+
+**US 01.03.01 (revised 2018-02-16)**
+
+As a patient, I want to edit the details for any one of my problems.
+
+**Use Case 3: Patient Edits Detail**
+
+| Category      | Description   |
+| ------------- |-------------|
+| Participating Actors| Patient |
+| Goal      | Patient changes detail for one or more of their problems |
+| Trigger | Patient would like to edit the detail for one or more of their problems  |
+| Precondition| Patient must have at least one item (or more) to edit |
+| Postcondition | Patient's detail about one (or more) of their problem is edited and updated to App Database |
+| Flow | 1. Patient selects a problem they would like to edit<br/>2. App prompts patient for the detail they would like to edit from existing task <br/>3. Patient enters new detail about their problem <br/>4. App updates the detail and saves the information to App's database and display updated details on the screen.
+| Exception | 2.1.1 Patient decides to not update any detail <br/> 2.1.2 App's closes dialog box and no information is changed <br/> 3.1.1 Patient enters invalid information <br/> 3.1.2  App notifies patient and prompts them to enter valid information <br/> 4.1.1 App fails to save changes and displays error message  |
+| Includes | blank      |
+| Extends | Use Case 2: Patient views their problems      |
+| Related Artifacts | ElasticSearch      |
+
+**US 01.04.01**
+
+As a patient, I want to delete a problem of mine.
+
+**Use Case 4: Patient Deletes problem**
+
+| Category      | Description   |
+| ------------- |-------------|
+| Participating Actors| Patient |
+| Goal      | Patient deletes one or more of their problems |
+| Trigger | Patient would like to delete one or more of their problems  |
+| Precondition| Patient must have at least one item (or more) to delete |
+| Postcondition | Patient's deletes one (or more) of their problem and changes are made to App Database |
+| Flow | 1. Patient selects a problem they would like to delete<br/>2. App prompts patient for confirmation to delete <br/>3. Patient gives confirmation to delete <br/>4. App deletes the problem from Patient's problem record and displays list of current problems
+| Exception | 2.1 Patient cancels the task<br/> 2.1 App's closes dialog box and no information is changed <br/> 4.1 App is unable to delete task, display error message to screen <br/> 4.2  App displays unchanged Patient's problem list onto screen  |
+| Includes | blank      |
+| Extends | Use Case 2: Patient views their problems      |
+| Related Artifacts | ElasticSearch      |
+
+**US 01.05.01**
+
+As a patient I want to add records (photos, locations, comments) to problems.
 
 **US 04.01.01**
 
