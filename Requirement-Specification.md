@@ -213,9 +213,56 @@ As a patient, I need to have a slideshow mode whereby photo records of a problem
 
 **US 03.01.03** As a patient, I want the contact information to include an email address and a phone number.
 
+**Use Case: Patient creates profile**
+
+| Category      | Description   |
+| ------------- |-------------|
+| Participating Actors| Patient |
+| Goal | Patient has a profile which contains a unique userid, and contact information (email address and phone number) |
+| Trigger | User signs up for the app, creating their profile |
+| Precondition| userid and contact information must not be in use|
+| Postcondition | Patient creates a profile that contains a unique userid, and contact information (email address and phone number)|
+| Flow | 1. Patient is prompted to enter information <br/>2. App creates profile & saves to database and displays message of successful profile creation
+| Exception | 1.1.1  userid under 8 characters <br/>1.1.2 App ask user to re-enter userid <br/>1.2.1 userid is already taken <br/>1.2.2 App prompts user to enter another userid <br/>1.3.1 Contact information in use <br/>1.3.2 App prompts patient to enter another email address and/or phone nuumber
+| Includes |  |
+| Extends |  |
+| Related Artifacts | |
+
+
 **US 03.02.01** As a patient, I want to edit the contact information in my profile.
 
+
+**Use Case: Patient edits profile**
+
+| Category      | Description   |
+| ------------- |-------------|
+| Participating Actors| Patient |
+| Goal | Patient successfully edits contact information for their profile |
+| Trigger | Patient wants to edit their contact information |
+| Precondition| Patient must have profile with contact information in order to edit|
+| Postcondition | Patient's contact information is updated|
+| Flow | 1. Patient request to edit contact information <br/>2. App prompts Patient to edit/enter new contact information and displays current contact information <br/>3. User enters contact information and confirms <br/>4. App prompts Patient to confirm changes <br/> 5. Patient confirms <br/> 6. App saves and display new contact information on Patient's profile |
+ Exception | 3.1 Patient enters incorrect or invalid information <br/>3.1 App prompts Patient to enter valid information <br/>4.1 Patient cancels <br/>4.2 App returns to profile screen with original contact information <br/>6.1 App is unable to save new contact information <br/>6.2 App displays error message and returns to profile screen with original contact information
+| Includes |  |
+| Extends |  |
+| Related Artifacts | ElasticSearch User Index|
+
 **US 03.03.01** As a patient or care provider, I want to, whenever a username is shown, be able to retrieve and see its corresponding contact information.
+
+**Use Case: Get Contact Information**
+
+| Category      | Description   |
+| ------------- |-------------|
+| Participating Actors| Patients or Care provider |
+| Goal | Participating Actors are able to view contact information corresponding to username|
+| Trigger | Participating Actors would like to view contact information given a username  |
+| Precondition| Username must exist |
+| Postcondition | Contact information for a given username is displayed on screen|
+| Flow | 1. Participating Actors input username into the search bar <br/> 2. Application retrieves information about user from database <br/> 4. Contact information for the username is displayed on screen
+|Exception | 2.1 Username does not exist <br/> 2.2 App does not display any contact information on screen
+| Includes |  |
+| Extends |  |
+| Related Artifacts | ElasticSearch User Index|
 
 **US 04.01.01**
 
