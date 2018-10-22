@@ -2,7 +2,7 @@
 ![](https://image.ibb.co/i72Laq/301storyboard-1.png)
 [Full-size Image](https://image.ibb.co/i72Laq/301storyboard-1.png)
 Note: 
-* For explanation of diagram flow, see individual screen explanations 
+* For explanation of diagram flow, please see individual screen explanations 
 * In general, all information is saved upon entering, navigating backward, or to another screen
 * Removing a record/problem returns the user to the previous screen (based on hierarchy)
 ## Physician Starting Screen
