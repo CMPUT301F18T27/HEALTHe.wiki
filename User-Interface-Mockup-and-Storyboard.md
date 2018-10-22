@@ -14,6 +14,7 @@ Note:
 ## Patient List
 ![](https://image.ibb.co/hPA9kq/patient-List.png)
 * Physician is displayed a list of their associated patients
+* Physician may select 'Add Patient' button to view 'Add Patient Screen' (UC 14)
 
 Note: First item of list is a search bar - allows searching for patient by id (UC 12)
 ## Add Patient Screen
