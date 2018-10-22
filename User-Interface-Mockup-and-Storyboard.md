@@ -10,7 +10,7 @@ Note:
 ## Login Screen
 ![](https://image.ibb.co/g6hWyA/login.png)
 * First screen the user sees for user identification
-* User has to login with an existing user id
+* User has to login by inputting an existing user id on the textbox
 * New user can click on "Sign Up" button to be brought to Signup Screen to create a new profile
 * "Log in as patient" button brings user to Patient Starting Screen
 * "Log in as Care Provider" button brings user to Physician Starting Screen
@@ -19,6 +19,7 @@ Note:
 * Screen for creating a new profile
 * User must input a unique user id and provide email address and phone number in the corresponding PlainText views
 * "Sign up" button checks if user id is unique.
+* Covers UC 10
 If so, it will create a new profile and send user back to login screen. 
 Else, an error saying "user id already taken" will be displayed
 ## Physician Starting Screen
