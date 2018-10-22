@@ -44,12 +44,15 @@ Note: May wish to ask user for confirmation before deleting
 * User may select 'Add Record' to create a new 'Record' and add it to their 'Record List' for the associated problem (UC 5)
 ## Record
 ![](https://image.ibb.co/d7J6WV/record.png)
-* User may select body location by selecting the field (text substitute for approximate location will fill the field) - on selection user will be able to view and select a location from the 'Body Location' screen (UC 21)
+* User may view/modify body location by selecting the field (text substitute for approximate location will fill the field) - on selection user will be able to view and select a location from the 'Body Location' screen (UC 21)
+* User may view/modify geolocation by selecting the field (text substitute formatting unclear yet) - on selection user will be able to modify location (unclear of implementation yet) (UC 18 / UC 19)
 * User may view a preview of comments that have been left for this record (patient or physician) 
 * User may select comments to view full-screen comments for this record
-* User may view (with scroll) photos that have been left for this record (patient or physician)
-* User may select add photo to open camera screen
+* User may view (with scroll) photos that have been left for this record (patient or physician) (UC 17)
+* User may select add photo to open camera screen (UC 16)
 * User may select 'Delete Record' to remove
+
+Note: May wish to have option to delete a photo
 ## Body Location
 ![](https://image.ibb.co/nEHYBV/body-Location.png)
 * User may select a location on the body or view previously selected location (when a location is select it will appear as a mark on this diagram) (UC 20)
@@ -59,6 +62,7 @@ Note: May wish to ask user for confirmation before deleting
 * User may add a comment by selecting the comment list (tap)
 ## Camera
 ![](https://image.ibb.co/hzUfrV/camera.png)
-
+* User's camera is activated and displayed instructions on how to achieve consistency (to be decided how to implement)
+* User may select the photo '[Capture Photo]' button to capture an image with the camera and add it to the list of images saved for the associated record (UC 16)
 
 
