@@ -58,7 +58,7 @@ Note: May wish to have option to delete a photo
 * User may select a location on the body or view previously selected location (when a location is select it will appear as a mark on this diagram) (UC 20)
 ## Comments
 ![](https://image.ibb.co/kD925q/comments.png)
-* User may view the comments associated with a record (patient and physician will be distinguished by prefixing message with "userid: ")
+* User may view the comments associated with a record (patient and physician will be distinguished by prefixing message with "userid: ") (UC 7)
 * User may add a comment by selecting the comment list (tap)
 ## Camera
 ![](https://image.ibb.co/hzUfrV/camera.png)
