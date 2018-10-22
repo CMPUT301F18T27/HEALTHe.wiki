@@ -20,6 +20,8 @@
 * Patient may view/modify their own personal information
 * Patient or viewing physician may select view problems to view list of problems
 
+Note: We may may wish to restrict physicians ability to modify/delete information or add a use case to cover this ability
+
 Note: Depending on whether a physician can also be a patient or would use a separate account for such instances, we may wish to have multiple profiles (or hide the 'View Problems' button)
 
 Note: We may wish to limit doctor's ability to modify patient's information
@@ -38,6 +40,8 @@ Note: All modifications will be saved on 'back'
 * User may select 'Remove Problem' to delete this problem (UC 4)
 
 Note: May wish to ask user for confirmation before deleting
+
+Note: We may may wish to restrict physicians ability to modify/delete information or add a use case to cover this ability
 ## Records List
 ![](https://image.ibb.co/jZsYBV/record-List.png)
 * User may select a record from the list (tap) to view its contents (UC 6)
@@ -55,9 +59,14 @@ Note: May wish to ask user for confirmation before deleting
 Note: all information will be saved on local device if server cannot be reached (UC 15)
 
 Note: May wish to have option to delete a photo
+
+Note: We may may wish to restrict physicians ability to modify/delete information or add a use case to cover this ability
+
 ## Body Location
 ![](https://image.ibb.co/nEHYBV/body-Location.png)
 * User may select a location on the body or view previously selected location (when a location is select it will appear as a mark on this diagram) (UC 20)
+
+Note: We may may wish to restrict physicians ability to add/modify body location or add a use case to cover this ability
 ## Comments
 ![](https://image.ibb.co/kD925q/comments.png)
 * User may view the comments associated with a record (patient and physician will be distinguished by prefixing message with "userid: ") (UC 7)
@@ -66,5 +75,7 @@ Note: May wish to have option to delete a photo
 ![](https://image.ibb.co/hzUfrV/camera.png)
 * User's camera is activated and displayed instructions on how to achieve consistency (to be decided how to implement) (UC 8)
 * User may select the photo '[Capture Photo]' button to capture an image with the camera and add it to the list of images saved for the associated record (UC 16)
+
+Note: We may may wish to restrict physicians ability to add photos or add a use case to cover this ability
 
 
