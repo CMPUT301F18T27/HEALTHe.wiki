@@ -1,6 +1,6 @@
 
-![](https://image.ibb.co/i72Laq/301storyboard-1.png)
-[Full-size Image](https://image.ibb.co/i72Laq/301storyboard-1.png)
+![](https://image.ibb.co/jxMukq/301storyboard-s.png)
+[Full-size Image](https://image.ibb.co/jxMukq/301storyboard-s.png)
 Note: 
 * For explanation of diagram flow, please see individual screen explanations 
 * In general, all information is saved upon entering, navigating backward, or to another screen
@@ -60,6 +60,7 @@ Note: We may may wish to restrict physicians ability to modify/delete informatio
 * User may select comments to view full-screen comments for this record
 * User may view (with scroll) photos that have been left for this record (patient or physician) (UC 17)
 * User may select add photo to open camera screen (UC 16)
+* User may select slideshow to view all photos for this record (one at a time) in a separate screen (UC 9)
 * User may select 'Delete Record' to remove
 
 Note: all information will be saved on local device if server cannot be reached (UC 15)
@@ -83,5 +84,8 @@ Note: We may may wish to restrict physicians ability to add/modify body location
 * User may select the photo '[Capture Photo]' button to capture an image with the camera and add it to the list of images saved for the associated record (UC 16)
 
 Note: We may may wish to restrict physicians ability to add photos or add a use case to cover this ability
+
+## Slideshow
+* User is displayed an automatically transitioning slideshow of photos for the associated record (UC 9)
 
 
