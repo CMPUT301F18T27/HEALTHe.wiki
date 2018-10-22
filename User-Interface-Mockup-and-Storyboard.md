@@ -3,18 +3,24 @@
 [Full-size Image](https://image.ibb.co/e1ayBV/301storyboard-2.png)
 
 Note: 
-* For explanation of diagram flow, please see individual screen explanations 
+* For further explanation of diagram flow, please see individual screen explanations 
 * In general, all information is saved upon entering, navigating backward, or to another screen
 * Removing a record/problem returns the user to the previous screen (based on hierarchy)
 * May wish to add 'Back' buttons to each screen rather than rely on physical back buttons on device
 ## Login Screen
 ![](https://image.ibb.co/g6hWyA/login.png)
-* User has to login as either physician or patient with existing user id
-* New user has to create a new profile
+* First screen the user sees for user identification
+* User has to login with an existing user id
+* New user can click on "Sign Up" button to be brought to Signup Screen to create a new profile
+* "Log in as patient" button brings user to Patient Starting Screen
+* "Log in as Care Provider" button brings user to Physician Starting Screen
 ## Signup Screen
-![](https://ibb.co/kNttBV)
-* User must input a unique user id
-* User must provide email address and phone number
+![](https://image.ibb.co/h9zpkq/signup.png)
+* Screen for creating a new profile
+* User must input a unique user id and provide email address and phone number in the corresponding PlainText views
+* "sign up" button checks if user id is unique
+if so, it will create a new profile and send user back to login screen
+else, an error saying "user id already taken" will be displayed
 ## Physician Starting Screen
 ![](https://image.ibb.co/d3SddA/physician-Main.png)
 * Physician may select 'Patient List' to view the list of patients that they are associated with (UC 14)
