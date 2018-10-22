@@ -121,3 +121,4 @@ Note: We may may wish to restrict physicians ability to add photos or add a use 
 ![](https://image.ibb.co/c0408A/search-result.png)
 * displays results of query from Search Problems/Records in a recycleview
 * selecting a result will bring the user to the view of that problem/record
+* covers UC 13
