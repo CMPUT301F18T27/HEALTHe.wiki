@@ -11,6 +11,11 @@ Note:
 ![](https://image.ibb.co/d3SddA/physician-Main.png)
 * Physician may select 'Patient List' to view the list of patients that they are associated with (UC 14)
 * Physician may select 'Profile' to view and modify their personal information.
+## Patient List
+![](https://image.ibb.co/hPA9kq/patient-List.png)
+* Physician is displayed a list of their associated patients
+
+Note: First item of list is a search bar - allows searching for patient by id (UC 12)
 ## Add Patient Screen
 ![](https://image.ibb.co/eX64JA/add-Patient.png)
 * Physician may add a patient to their list by entering the patient ID and selecting 'Add Patient'(UC 1)
