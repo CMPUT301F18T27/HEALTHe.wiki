@@ -3,7 +3,7 @@
 [Full-size Image](https://image.ibb.co/i72Laq/301storyboard-1.png)
 ## Physician Starting Screen
 ![](https://image.ibb.co/d3SddA/physician-Main.png)
-* Physician may select 'Patient List' to view the list of patients that they are associated with
+* Physician may select 'Patient List' to view the list of patients that they are associated with (UC 14)
 * Physician may select 'Profile' to view and modify their personal information.
 ## Add Patient Screen
 ![](https://image.ibb.co/eX64JA/add-Patient.png)
@@ -34,18 +34,29 @@ Note: All modifications will be saved on 'back'
 * User may add/modify problem title by selecting the field (UC 3)
 * User may modify problem start date (defaults to date of creation) (UC 3)
 * User may add/modify problem description (UC 3)
-* User may select 'Records' to view their list of previously defined records for this problem
+* User may select 'Records' to view their list of previously defined records for this problem (UC 6)
 * User may select 'Remove Problem' to delete this problem (UC 4)
 
 Note: May wish to ask user for confirmation before deleting
 ## Records List
 ![](https://image.ibb.co/jZsYBV/record-List.png)
+* User may select a record from the list (tap) to view its contents (UC 6)
+* User may select 'Add Record' to create a new 'Record' and add it to their 'Record List' for the associated problem (UC 5)
 ## Record
 ![](https://image.ibb.co/d7J6WV/record.png)
+* User may select body location by selecting the field (text substitute for approximate location will fill the field) - on selection user will be able to view and select a location from the 'Body Location' screen (UC 21)
+* User may view a preview of comments that have been left for this record (patient or physician) 
+* User may select comments to view full-screen comments for this record
+* User may view (with scroll) photos that have been left for this record (patient or physician)
+* User may select add photo to open camera screen
+* User may select 'Delete Record' to remove
 ## Body Location
 ![](https://image.ibb.co/nEHYBV/body-Location.png)
+* User may select a location on the body or view previously selected location (when a location is select it will appear as a mark on this diagram) (UC 20)
 ## Comments
 ![](https://image.ibb.co/kD925q/comments.png)
+* User may view the comments associated with a record (patient and physician will be distinguished by prefixing message with "userid: ")
+* User may add a comment by selecting the comment list (tap)
 ## Camera
 ![](https://image.ibb.co/hzUfrV/camera.png)
 
