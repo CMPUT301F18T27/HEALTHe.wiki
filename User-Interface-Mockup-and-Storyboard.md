@@ -31,7 +31,7 @@ Else, an error saying "user id already taken" will be displayed
 * Physician is displayed a list of their associated patients
 * Physician may select 'Add Patient' button to view 'Add Patient Screen' (UC 14)
 
-Note: First item of list is a search bar - allows searching for patient by id (UC 12)
+Note: First item of list is a search bar - allows searching for patient by id (this takes the physician to the patient's profile) (UC 12) 
 ## Add Patient Screen
 ![](https://image.ibb.co/eX64JA/add-Patient.png)
 * Physician may add a patient to their list by entering the patient ID and selecting 'Add Patient'(UC 1)
