@@ -1,6 +1,10 @@
 
 ![](https://image.ibb.co/i72Laq/301storyboard-1.png)
 [Full-size Image](https://image.ibb.co/i72Laq/301storyboard-1.png)
+Note: 
+* For explanation of diagram flow, see individual screen explanations 
+* In general, all information is saved upon entering, navigating backward, or to another screen
+* Removing a record/problem returns the user to the previous screen (based on hierarchy)
 ## Physician Starting Screen
 ![](https://image.ibb.co/d3SddA/physician-Main.png)
 * Physician may select 'Patient List' to view the list of patients that they are associated with (UC 14)
@@ -19,6 +23,8 @@
 * Physician may view/modify the currently selected patient's personal information (at their request) (UC 12)
 * Patient may view/modify their own personal information
 * Patient or viewing physician may select view problems to view list of problems
+
+Note: May wish to add option for physician to remove a patient (from their patient list)
 
 Note: We may may wish to restrict physicians ability to modify/delete information or add a use case to cover this ability
 
