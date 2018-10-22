@@ -1,4 +1,7 @@
-![](https://image.ibb.co/nHvTBV/storyboard.png)
+# Storyboard
+![](https://image.ibb.co/g0Okaq/301storyboard.png)
+[Full-size Image](https://image.ibb.co/g0Okaq/301storyboard.png)
+# UI Prototype
 ## Physician Starting Screen
 ![](https://image.ibb.co/d3SddA/physician-Main.png)
 * Physician may select 'Patient List' to view the list of patients that they are associated with
