@@ -15,8 +15,8 @@
 * Patient may select 'Profile to view and modify their personal information
 ## Profile Screen
 ![](https://image.ibb.co/eGyUkq/profile.png)
-* Physician may view/modify their own personal information by selecting the desired field
-* Physician may view/modify the currently selected patient's personal information (at their request)
+* Physician may view/modify their own personal information by selecting the desired field (UC 11)
+* Physician may view/modify the currently selected patient's personal information (at their request) (UC 12)
 * Patient may view/modify their own personal information
 * Patient or viewing physician may select view problems to view list of problems
 
