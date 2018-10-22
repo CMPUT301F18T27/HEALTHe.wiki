@@ -57,7 +57,7 @@ Note: We may wish to limit doctor's ability to modify patient's information
 
 Note: All modifications will be saved on 'back'
 ## Problem List
-![](https://image.ibb.co/cKTjJA/problem-List.png)
+![](https://image.ibb.co/nQtrgV/problem-List2.png)
 * Patient may select a previously defined problem from the generated list (title|date|no. records) (UC 2)
 * Patient may select 'Add Problem' to create and add a new 'Problem' to their 'Problem List'
 ## Problem
