@@ -8,7 +8,7 @@ Note:
 * Removing a record/problem returns the user to the previous screen (based on hierarchy)
 * May wish to add 'Back' buttons to each screen rather than rely on physical back buttons on device
 ## Login Screen
-![](https://ibb.co/kT3FQq)
+![](https://image.ibb.co/g6hWyA/login.png)
 * User has to login as either physician or patient with existing user id
 * New user has to create a new profile
 ## Signup Screen
