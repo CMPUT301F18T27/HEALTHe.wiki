@@ -58,8 +58,9 @@ Note: We may wish to limit doctor's ability to modify patient's information
 Note: All modifications will be saved on 'back'
 ## Problem List
 ![](https://image.ibb.co/nQtrgV/problem-List2.png)
-* Patient may select a previously defined problem from the generated list (title|date|no. records) (UC 2)
-* Patient may select 'Add Problem' to create and add a new 'Problem' to their 'Problem List'
+* User may select a previously defined problem from the generated list (title|date|no. records) (UC 2)
+* User may select 'Add Problem' to create and add a new 'Problem' to their 'Problem List'
+* User may select 'Search Problems/Records' to view a search screen to find problems/records by: geo-location, body-location, or keyword (UC 13)
 ## Problem
 ![](https://image.ibb.co/dCwtBV/problem.png)
 * User may add/modify problem title by selecting the field (UC 3)
