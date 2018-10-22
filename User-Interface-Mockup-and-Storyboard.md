@@ -1,6 +1,6 @@
 
-![](https://image.ibb.co/e1ayBV/301storyboard-2.png)
-[Full-size Image](https://image.ibb.co/e1ayBV/301storyboard-2.png)
+![](https://image.ibb.co/nsx3TA/301storyboard-s-1.png)
+[Full-size Image](https://image.ibb.co/nsx3TA/301storyboard-s-1.png)
 
 Note: 
 * For further explanation of diagram flow, please see individual screen explanations 
