@@ -8,14 +8,16 @@ Note:
 * Removing a record/problem returns the user to the previous screen (based on hierarchy)
 * May wish to add 'Back' buttons to each screen rather than rely on physical back buttons on device
 ## Login Screen
-![](https://image.ibb.co/g6hWyA/login.png)
+<img src="https://image.ibb.co/g6hWyA/login.png" width="406" height="676"/>
+
 * First screen the user sees for user identification
 * User has to login by inputting an existing user id on the textbox
 * New user can click on "Sign Up" button to be brought to Signup Screen to create a new profile
 * "Log in as patient" button brings user to Patient Starting Screen
 * "Log in as Care Provider" button brings user to Physician Starting Screen
 ## Signup Screen
-![](https://image.ibb.co/h9zpkq/signup.png)
+<img src="https://image.ibb.co/h9zpkq/signup.png" width="406" height="676"/>
+
 * Screen for creating a new profile
 * User must input a unique user id and provide email address and phone number in the corresponding PlainText views
 * "Sign up" button checks if user id is unique.
@@ -114,11 +116,13 @@ Note: We may may wish to restrict physicians ability to add photos or add a use 
 * User is displayed an automatically transitioning slideshow of photos for the associated record (UC 9)
 
 ## Search Problems/Records
-![](https://image.ibb.co/e1Upkq/search.png)
+<img src="https://image.ibb.co/e1Upkq/search.png" width="406" height="676"/>
+
 * Lets the user specify a set of keywords, and search for all problems or records that are near a particular body-location.
 * "Search" button sends the user to a search results screen
 ## Search Results
-![](https://image.ibb.co/c0408A/search-result.png)
+<img src="https://image.ibb.co/c0408A/search-result.png" width="406" height="676"/>
+
 * displays results of query from Search Problems/Records in a recycleview
 * selecting a result will bring the user to the view of that problem/record
 * covers UC 13
