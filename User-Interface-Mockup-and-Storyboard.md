@@ -113,13 +113,11 @@ Note: We may may wish to restrict physicians ability to add photos or add a use 
 ![](https://image.ibb.co/n1UarV/slideshow.png)
 * User is displayed an automatically transitioning slideshow of photos for the associated record (UC 9)
 
-
 ## Search Problems/Records
 ![](https://image.ibb.co/e1Upkq/search.png)
 * Let's the user specify a set of keywords, and search for all problems or records that are near a particular body-location.
 * "Search" button sends the user to a search results screen
-
 ## Search Results
 ![](https://image.ibb.co/c0408A/search-result.png)
 * displays results of query from Search Problems/Records in a recycleview
-* selecting a result will 
+* selecting a result will bring the user to the view of that problem/record
