@@ -1,6 +1,7 @@
 
 ![](https://image.ibb.co/jxMukq/301storyboard-s.png)
 [Full-size Image](https://image.ibb.co/jxMukq/301storyboard-s.png)
+
 Note: 
 * For explanation of diagram flow, please see individual screen explanations 
 * In general, all information is saved upon entering, navigating backward, or to another screen
