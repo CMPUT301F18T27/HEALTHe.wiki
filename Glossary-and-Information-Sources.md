@@ -13,11 +13,11 @@
 | Goal | the desired outcome of a completed use case flow |
 | Participating Actor | a role that is involved in a specific use case task |
 | Patient | a type of user that uses the application to record problems for future reference |
+| Physician | see Care Provider |
 | Post-Condition | a condition that is a result of the use case flow |
 | Pre-Condition | a condition that is required before the use case flow can occur |
 | Problem | a question raised for inquiry, consideration, or solution; specifically a physical anomaly that relates to health|
 | Profile | a collection of data that contains information about the patient user |
-| Physician | see Care Provider |
 | Records | additional information added to an existing problem such as photos, comments, location, etc... |
 | Requirement | a specific description of what is needed or desired to be implemented within the application |
 | Storyboard | a panel or series of panels on which a set of sketches is arranged depicting consecutively the important changes of scene and action in a series of shots |
