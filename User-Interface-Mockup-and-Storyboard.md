@@ -54,7 +54,7 @@ Note: We may may wish to restrict physicians ability to modify/delete informatio
 * User may select a record from the list (tap) to view its contents (UC 6)
 * User may select 'Add Record' to create a new 'Record' and add it to their 'Record List' for the associated problem (UC 5)
 ## Record
-![](https://image.ibb.co/d7J6WV/record.png)
+![](https://image.ibb.co/hmtPkq/record2.png)
 * User may view/modify body location by selecting the field (text substitute for approximate location will fill the field) - on selection user will be able to view and select a location from the 'Body Location' screen (UC 21)
 * User may view/modify geolocation by selecting the field (text substitute formatting unclear yet) - on selection user will be able to modify location (unclear of implementation yet) (UC 18 / UC 19)
 * User may view a preview of comments that have been left for this record (patient or physician) 
@@ -87,6 +87,7 @@ Note: We may may wish to restrict physicians ability to add/modify body location
 Note: We may may wish to restrict physicians ability to add photos or add a use case to cover this ability
 
 ## Slideshow
+![](https://image.ibb.co/n1UarV/slideshow.png)
 * User is displayed an automatically transitioning slideshow of photos for the associated record (UC 9)
 
 
