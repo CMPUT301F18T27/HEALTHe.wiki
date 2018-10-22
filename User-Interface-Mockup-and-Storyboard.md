@@ -1,7 +1,6 @@
-# Storyboard
-![](https://image.ibb.co/g0Okaq/301storyboard.png)
-[Full-size Image](https://image.ibb.co/g0Okaq/301storyboard.png)
-# UI Prototype
+
+![](https://image.ibb.co/i72Laq/301storyboard-1.png)
+[Full-size Image](https://image.ibb.co/i72Laq/301storyboard-1.png)
 ## Physician Starting Screen
 ![](https://image.ibb.co/d3SddA/physician-Main.png)
 * Physician may select 'Patient List' to view the list of patients that they are associated with
@@ -18,7 +17,7 @@
 ![](https://image.ibb.co/eGyUkq/profile.png)
 * Physician may view/modify their own personal information by selecting the desired field
 * Physician may view/modify the currently selected patient's personal information (at their request)
-* Patient may view/modify their own personal information (UC 3)
+* Patient may view/modify their own personal information
 * Patient or viewing physician may select view problems to view list of problems
 
 Note: Depending on whether a physician can also be a patient or would use a separate account for such instances, we may wish to have multiple profiles (or hide the 'View Problems' button)
@@ -28,10 +27,17 @@ Note: We may wish to limit doctor's ability to modify patient's information
 Note: All modifications will be saved on 'back'
 ## Problem List
 ![](https://image.ibb.co/cKTjJA/problem-List.png)
-* Patient may select a previously defined problem from the generated list (title|date|no. records)
+* Patient may select a previously defined problem from the generated list (title|date|no. records) (UC 2)
 * Patient may select 'Add Problem' to create and add a new 'Problem' to their 'Problem List'
 ## Problem
 ![](https://image.ibb.co/dCwtBV/problem.png)
+* User may add/modify problem title by selecting the field (UC 3)
+* User may modify problem start date (defaults to date of creation) (UC 3)
+* User may add/modify problem description (UC 3)
+* User may select 'Records' to view their list of previously defined records for this problem
+* User may select 'Remove Problem' to delete this problem (UC 4)
+
+Note: May wish to ask user for confirmation before deleting
 ## Records List
 ![](https://image.ibb.co/jZsYBV/record-List.png)
 ## Record
