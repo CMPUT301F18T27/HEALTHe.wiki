@@ -1,6 +1,6 @@
 
-![](https://image.ibb.co/jxMukq/301storyboard-s.png)
-[Full-size Image](https://image.ibb.co/jxMukq/301storyboard-s.png)
+![](https://image.ibb.co/e1ayBV/301storyboard-2.png)
+[Full-size Image](https://image.ibb.co/e1ayBV/301storyboard-2.png)
 
 Note: 
 * For explanation of diagram flow, please see individual screen explanations 
@@ -20,7 +20,7 @@ Note:
 * Patent may select 'Problem List' to view a list of their previously defined problems
 * Patient may select 'Profile to view and modify their personal information
 ## Profile Screen
-![](https://image.ibb.co/eGyUkq/profile.png)
+![](https://image.ibb.co/k1f4kq/profile2.png)
 * Physician may view/modify their own personal information by selecting the desired field (UC 11)
 * Physician may view/modify the currently selected patient's personal information (at their request) (UC 12)
 * Patient may view/modify their own personal information
