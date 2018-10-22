@@ -115,7 +115,7 @@ Note: We may may wish to restrict physicians ability to add photos or add a use 
 
 ## Search Problems/Records
 ![](https://image.ibb.co/e1Upkq/search.png)
-* Let's the user specify a set of keywords, and search for all problems or records that are near a particular body-location.
+* Lets the user specify a set of keywords, and search for all problems or records that are near a particular body-location.
 * "Search" button sends the user to a search results screen
 ## Search Results
 ![](https://image.ibb.co/c0408A/search-result.png)
