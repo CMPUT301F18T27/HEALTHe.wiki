@@ -7,6 +7,14 @@ Note:
 * In general, all information is saved upon entering, navigating backward, or to another screen
 * Removing a record/problem returns the user to the previous screen (based on hierarchy)
 * May wish to add 'Back' buttons to each screen rather than rely on physical back buttons on device
+## Login Screen
+![](https://ibb.co/kT3FQq)
+* User has to login as either physician or patient with existing user id
+* New user has to create a new profile
+## Signup Screen
+![](https://ibb.co/kNttBV)
+* User must input a unique user id
+* User must provide email address and phone number
 ## Physician Starting Screen
 ![](https://image.ibb.co/d3SddA/physician-Main.png)
 * Physician may select 'Patient List' to view the list of patients that they are associated with (UC 14)
