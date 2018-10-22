@@ -6,6 +6,7 @@ Note:
 * For explanation of diagram flow, please see individual screen explanations 
 * In general, all information is saved upon entering, navigating backward, or to another screen
 * Removing a record/problem returns the user to the previous screen (based on hierarchy)
+* May wish to add 'Back' buttons to each screen rather than rely on physical back buttons on device
 ## Physician Starting Screen
 ![](https://image.ibb.co/d3SddA/physician-Main.png)
 * Physician may select 'Patient List' to view the list of patients that they are associated with (UC 14)
