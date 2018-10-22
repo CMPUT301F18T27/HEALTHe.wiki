@@ -18,9 +18,9 @@ Note:
 ![](https://image.ibb.co/h9zpkq/signup.png)
 * Screen for creating a new profile
 * User must input a unique user id and provide email address and phone number in the corresponding PlainText views
-* "sign up" button checks if user id is unique
-if so, it will create a new profile and send user back to login screen
-else, an error saying "user id already taken" will be displayed
+* "sign up" button checks if user id is unique.
+If so, it will create a new profile and send user back to login screen. 
+Else, an error saying "user id already taken" will be displayed
 ## Physician Starting Screen
 ![](https://image.ibb.co/d3SddA/physician-Main.png)
 * Physician may select 'Patient List' to view the list of patients that they are associated with (UC 14)
