@@ -52,6 +52,8 @@ Note: May wish to ask user for confirmation before deleting
 * User may select add photo to open camera screen (UC 16)
 * User may select 'Delete Record' to remove
 
+Note: all information will be saved on local device if server cannot be reached (UC 15)
+
 Note: May wish to have option to delete a photo
 ## Body Location
 ![](https://image.ibb.co/nEHYBV/body-Location.png)
