@@ -62,7 +62,7 @@ Note: May wish to have option to delete a photo
 * User may add a comment by selecting the comment list (tap)
 ## Camera
 ![](https://image.ibb.co/hzUfrV/camera.png)
-* User's camera is activated and displayed instructions on how to achieve consistency (to be decided how to implement)
+* User's camera is activated and displayed instructions on how to achieve consistency (to be decided how to implement) (UC 8)
 * User may select the photo '[Capture Photo]' button to capture an image with the camera and add it to the list of images saved for the associated record (UC 16)
 
 
