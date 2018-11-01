@@ -154,11 +154,11 @@ As care provider, I want to add new comment records to a problem for my patients
 | ------------- |-------------|
 | Participating Actors| Care Provider |
 | Goal | Care Provider's comment records is added to Patient's problem|
-| Trigger | Care Provider would like to add new comment records to a problem for my patients |
-| Precondition| Patient must have at least one (or more) problem to add records to|
+| Trigger | Care Provider would like to add new comment records to a problem for a patient |
+| Precondition| Patient must have at least one (or more) problems to add records to|
 | Postcondition | Care Provider's comment records are added to App Database |
-| Flow | 1. Care Provider selects a problem they would like to add comment record to <br/> 2. Care Provider enters comments <br/> 3. Care Provider is prompted for confirmation to add comments records to problems <br/> 4. Care Provider confirms <br/> 5. App saves comment records to database and displays current records of Patient's problem
-| Exception | 3.1  Care Provider cancels the task <br/> 5. App cannot save comment records to database and display message is shown
+| Flow | 1. Care Provider selects a problem they would like to add comment record to <br/> 2. Care Provider enters comments <br/> 3. Care Provider is prompted for confirmation to add comments records to problems <br/> 4. Care Provider confirms <br/> 5. App saves comment record to database and displays current records of Patient's problem
+| Exception | 3.1  Care Provider cancels the task <br/> 3.2 App returns to the previous screen.
 | Includes | blank      |
 | Extends | Use Case :  Patient or Care Provider views records      |
 | Related Artifacts | ElasticSearch      |
@@ -177,10 +177,10 @@ As a patient, I want some method of helping me take consistent photos, so that w
 | ------------- |-------------|
 | Participating Actors| Patient |
 | Goal | Patient is assisted with taking consistent photos|
-| Trigger | Patient needs help with taking consistent photos |
+| Trigger | Patient opens the camera portion of the app to take a progression photo |
 | Precondition| Patient must have at least one (or more) problem to add records to|
 | Postcondition | Patient receives help for taking photos|
-| Flow | 1. Care Provider wants to add photos to record <br/> 2. Application displays instruction and/or picture of how to take photos  <br/> 3. Patient submits photo <br/> 4. Application prompts patient to confirm photo <br/> 5. Patient confirms <br/> 6. Application saves photo in database  
+| Flow | 1. Patient opens the camera portion of the app to take a progression photo <br/> 2. Application displays instructions on how to take consistent photos overlayed on the camera<br/> 3. Patient takes the photo <br/> 4. Application prompts patient to confirm photo <br/> 5. Patient confirms <br/> 6. Application saves photo in database with a coresponfing timestamp to track progression.
 | Exception | 4.1  Patient cancels and photo is not added <br/> 6.1 Application does not save photo in database <br/> 
 | Includes | blank      |
 | Extends | Use Case :  Patient or Care Provider views records      |
@@ -288,8 +288,8 @@ As a patient or care provider, I want to specify a set of keywords, and search f
 | Trigger | Patient or care provider presses the specified search button  |
 | Precondition| Patient and care provider know what key words they would like to search. They are within the search activity already.  |
 | Postcondition | The app returns the desired search results to the user.    |
-| Flow | 1. System displays a text bar to put in keywords and 3 buttons, each to deal with each one of the specific searches.<br/>2. User puts in keywords and presses desired search. <br/>3. System searches databases for desired information and displays the information and a back button.<br/>4.User presses the back button which returns them to the search page.  |
-| Exception | 2.1 User presses the problems and records search button<br/>2.1.1 System continues to 3<br/>2.2 User presses the Geo-location search<br/>2.2.1 System continues to 3<br/>2.3 User presses body-location search<br/>2.3.1 System continues to 3<br/>3.1 User clicks on a specific problem or record<br/>3.1.1 System shows the information that comes with that record or problem    |
+| Flow | 1. System displays a text bar to put in keywords <br/>2. User puts in keywords and confirms search. <br/>3. System uses elastic search for the desired information and displays the information to the user.<br/>4.User presses the back button which returns them to the previous page.  |
+| Exception | 2.1 User enters no keywords<br/>2.1.1 System does not perform a search<br/>3.1 The search returns no results<br/>3.2 System informs the user no matches were found    |
 | Includes | blank      |
 | Extends | blank      |
 | Related Artifacts | Elastic Search    |
