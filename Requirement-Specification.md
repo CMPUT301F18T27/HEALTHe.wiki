@@ -139,7 +139,7 @@ As a patient, records can have a photo.
 | Precondition| Patient must have at least one (or more) problem to add records to  |
 | Postcondition | Patient's adds record to one (or more) of their problem and changes are made to App Database |
 | Flow | 1. Patient selects a problem they would like to add record to<br/>2. App displays current detail of problem  <br/>3. Patient decides to add record (photos, locations, comments) <br/>4. App prompts patient to enter information regarding record. <br/>5. Patient enters information for the record <br/>6. App prompts patient to confirm the addition of records <br/>7. Patient confirms addition of records <br/>8. Application saves changes to database and displays added records to screen with timestamp.
-| Exception | 1.1 Patient cancels the task <br/> 1.2 App's returns to view list <br/> 3.1 Patient cancels the task <br/>  3.2 Patient views detail about current problem prompting to add record <br/> 5.1 Patient enters invalid information <br/> 5.2 App displays error and prompts patient to enter valid information <br/> 8.1 App cannot save record to database and displays error message <br/> 8.2 App shows detail of problem and records|
+| Exception | 1.1 Patient cancels the task <br/> 1.2 App's returns to view list <br/> 5.1 Patient enters invalid information <br/> 5.2 App displays error and prompts patient to enter valid information <br/> 8.1 App cannot save record to database and displays error message <br/> 8.2 App shows detail of problem and records|
 | Includes | blank      |
 | Extends | Use Case 2: Patient views their problems      |
 | Related Artifacts | ElasticSearch      |
