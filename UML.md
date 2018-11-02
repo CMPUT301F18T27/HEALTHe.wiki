@@ -2,7 +2,7 @@
 
 [[https://github.com/CMPUT301F18T27/HEALTHe/blob/master/doc/UML.png]]
 
-[Fullsize image](https://github.com/CMPUT301F18T27/HEALTHe/blob/master/doc/UML.png)
+[Fullsize image](https://raw.githubusercontent.com/CMPUT301F18T27/HEALTHe/master/doc/UML.png)
 
 
 ## UML - Activity
