@@ -29,8 +29,6 @@
 * **US 01.04.01** As a patient, I want to delete a problem of mine
 
 ## Functionality
-**Use Case 13: Get Search Results**
-* **US 04.01.01** As a patient or care provider, I want to specify a set of keywords, and search for all problems or records that contains all the keywords
 
 **Use Case 14: Get Patients For Care Provider**
 * **US 06.01.01** As a care provider, I want to view a list of patients I am assigned to
