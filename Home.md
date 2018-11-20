@@ -12,3 +12,7 @@ Welcome to the HEALTHe wiki!
 4. [User Interface Mockup and Storyboard](https://github.com/CMPUT301F18T27/HEALTHe/wiki/User-Interface-Mockup-and-Storyboard)
 5. [Glossary and Information Sources](https://github.com/CMPUT301F18T27/HEALTHe/wiki/Glossary-and-Information-Sources)
 6. [Marking Rubic](https://eclass.srv.ualberta.ca/pluginfile.php/4548567/mod_resource/content/12/project-part-2-rubric.pdf)
+
+
+## Project Part 4
+1. [Reuse Statement](https://github.com/CMPUT301F18T27/HEALTHe/wiki/Reuse-Statement)
