@@ -39,7 +39,7 @@ As a patient, I want to view a list of my problems, with their titles, dates, an
 | Precondition| Patient must have recorded at least one problem to be viewed |
 | Postcondition | Patient is able to view all their recorded problems |
 | Flow | 1. Patient request view of all their recorded problem from the app<br/>2. App request the patient information from the App's database <br/>3. App shows the patient a list of all their problems with titles, dates, and number of records.
-| Exception | 3.1 If the patient has not recorded any problem then there is nothing displayed  |
+| Exception | 1.1 If the patient has not recorded any problem then there is nothing displayed  |
 | Includes | blank      |
 | Extends | blank      |
 | Related Artifacts | ElasticSearch      |
