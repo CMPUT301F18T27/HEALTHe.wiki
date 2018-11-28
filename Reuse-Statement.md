@@ -5,3 +5,7 @@ We have made use of the following external sources:
   * used for all application UI functionality
 * Junit - Found at: https://github.com/junit-team/
   * used for testing
+* Zxing (Apache License 2.0) - Found at: https://github.com/zxing/zxing
+  * used for creating QR codes
+* Barcode-Reader (Apache License 2.0) - Found at: https://github.com/avaneeshkumarmaurya/Barcode-Reader
+  * used for reading QR codes
