@@ -244,7 +244,9 @@ As a patient, I want body-location photos stored locally on my device (and remot
 **US 12.01.01** *new*
 
 As a sysadmin, I want to use a Free/Libre Open Source Software service-side tool such as Elasticsearch to host this application. No proprietary software for data-hosting.
-"Wow" Factor
+
+**"Wow" Factor**
+
 Non-trivial, visible requirement(s) of your choice that fit with the app, on approval from your TA. This should be decided for the initial use cases.
 
 An example could be a nice UI for the paper-cut-out-doll view. Another could be dealing with records (that have locations) from a map view.
