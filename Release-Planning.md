@@ -87,6 +87,19 @@ Note: Only implement offline abilities of problems. Records will be handled in p
 **Use Case 21: View Body Location**
 * **US 11.04.01** As a patient, when I view a body location it should be a clear indicator of a point on a body-location picture
 
+**Use Case 26: Choosing body locations to associate with a record**
+* **US 11.05.01** As a patient, when making a record I want to choose from available body locations to associate with a photo or a record.
+
+**Use Case 27: Add/Remove body location photos**
+* **US 11.06.01** As a patient, I should be able to add body location photos.
+* **US 11.07.01** As a patient, I should be able to remove body location photos.
+
+**Use Case 28: Labelling body locations**
+* **US 11.08.01** As a patient, I should be able to label body location photos.
+
+**Use Case 29: Storing body locations locally**
+* **US 11.09.01** As a patient, I want body-location photos stored locally on my device (and remotely) so that access to them is fast. 
+
 ## Update
 **Use Case 13: Get Search Results**
 * **US 04.02.01** As a patient or care provider, I want to specify a set of keywords, and search for all problems or records that are near a particular Geo-location
@@ -96,14 +109,22 @@ Note: Only implement offline abilities of problems. Records will be handled in p
 * **US 08.01.01** As a patient, I want to add or edit problems and records while off the network, and have these changes synchronized once I regain connectivity
 
 ## Login And Accounts
-**Use Case 16: Allowing the user to remain logged in**
+**Use Case 22: Allowing the user to remain logged in**
 * **US 03.04.01** As a patient or care provider, I do not want to have to ever use a password, remember a password, or have to care about a password. If I need security tokens or anything like that it must be hidden from me.
 
-**Use Case 17: Allow the user to same profile on another device**
+**Use Case 23: Allow the user to same profile on another device**
 * **US 03.05.01** As a patient or care provider, when I use a new device I want to be able to use the same profile.
 
-**Use Case 17: Allow the care provider to add a user via QR code**
+**Use Case 24: Allow the care provider to add a user via QR code**
 * **US 03.06.01** As a patient, I want to be able to share a very short code, or something visually scannable by a photo camera, with a care provider so they can add my profile.
 
-**Use Case 17: Allow the user to log in on a different device via QR code**
+**Use Case 25: Allow the user to log in on a different device via QR code**
 * **US 03.07.01** As a patient, I want to be able to share a very short code, or something visually scannable by a photo camera, with myself so I can enable a new device to browse as me.
+
+## SYS-ADMIN
+**Use Case 30: Allow the use of Free/Libre open source software service-side tool**
+* **US 12.01.01** As a sysadmin, I want to use a Free/Libre Open Source Software service-side tool such as Elasticsearch to host this application. No proprietary software for data-hosting.
+
+## WOW FACTOR
+**Use Case 31: Add a wow factor**
+Added heart rate sensor that allows heart rate data to be obtained
