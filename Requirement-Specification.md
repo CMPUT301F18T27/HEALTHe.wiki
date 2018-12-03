@@ -356,6 +356,23 @@ As a patient or care provider, I want to specify a set of keywords, and search f
 | Extends | blank      |
 | Related Artifacts | Elastic Search    |
 
+**Use Case 17: Add Patients For Care Provider**
+
+
+| Category      | Description   |
+| ------------- |-------------|
+| Participating Actors| Care Provider |
+| Goal      | To allow the care provider to see a list of all the patients they are assigned to, and add new Patients |
+| Trigger | The care provider presses a button called “Active Patients” |
+| Precondition| The care provider is already logged into the app  |
+| Postcondition | The app displays a list of the care providers active patients and an "Add Patient" button |
+| Flow | 1. System displays a button called “Active patients”<br/>2. User presses the “Active patients” button. <br/>3. System searches database for the care providers patient list and displays the correct patients for the care provider as well as a back button and an “add patient” button.<br/>4.User presses the back button which returns them to the home page.  |
+| Exception | 3.1 Care provider clicks on a patient in the list<br/>3.1.2 System grabs that patients data from the database and provides the data to the care provider. I.E all of the patients problems.<br/>3.2 Care provider presses “add patient” button<br/>3.2.1 System asks user for the patient information and displays a submit button<br/>3.2.2 System saves the new information to the database and sends the user back to the active patients page.     |
+| Includes | blank      |
+| Extends | blank      |
+| Related Artifacts | GSON    |
+
+
 **US 06.01.01**
 
 As a care provider, I want to view a list of patients I am assigned to.
@@ -372,18 +389,18 @@ As a care provider, I want to want to browse my patients problems.
 
 As a care provider, I want to add comment records to my patients' problems
 
-**Use Case 17: Get Patients For Care Provider**
+**Use Case 18: Get Patients For Care Provider**
 
 
 | Category      | Description   |
 | ------------- |-------------|
 | Participating Actors| Care Provider |
-| Goal      | To allow the care provider to see a list of all the patients they are assigned to, as well as add, browse patient problems and add comments to the record of said patients problems.  |
+| Goal      | To allow the care provider to see a list of all the patients they are assigned to, browse patient problems and add comments to the record of said patients problems.  |
 | Trigger | The care provider presses a button called “Active Patients” |
 | Precondition| The care provider is already logged into the app  |
 | Postcondition | The app displays a list of the care providers active patients   |
 | Flow | 1. System displays a button called “Active patients”<br/>2. User presses the “Active patients” button. <br/>3. System searches database for the care providers patient list and displays the correct patients for the care provider as well as a back button and an “add patient” button.<br/>4.User presses the back button which returns them to the home page.  |
-| Exception | 3.1 Care provider clicks on a patient in the list<br/>3.1.2 System grabs that patients data from the database and provides the data to the care provider. I.E all of the patients problems.<br/>3.1.3  User clicks on one of the patients problems<br/>3.1.4 System displays relevant information to the care provider and an “add comment” button<br/>3.1.5 Care provider presses the “add comment” button.<br/>3.1.6 Systems displays an alert box that allows the user to add a comment and a submit button.<br/>3.1.7 Care provider writes a comment and presses submit<br/>3.1.8 System saves the updated information to the database<br/>3.1.9 Care provider presses back buttons until home page is reached.<br/>3.2 Care provider presses “add patient” button<br/>3.2.1 System asks user for the patient information and displays a submit button<br/>3.2.2 System saves the new information to the database and sends the user back to the active patients page.     |
+| Exception | 3.1 Care provider clicks on a patient in the list<br/>3.1.2 System grabs that patients data from the database and provides the data to the care provider. I.E all of the patients problems.<br/>3.1.3  User clicks on one of the patients problems<br/>3.1.4 System displays relevant information to the care provider and an “add comment” button<br/>3.1.5 Care provider presses the “add comment” button.<br/>3.1.6 Systems displays an alert box that allows the user to add a comment and a submit button.<br/>3.1.7 Care provider writes a comment and presses submit<br/>3.1.8 System saves the updated information to the database<br/>3.1.9 Care provider presses back buttons until home page is reached.    |
 | Includes | blank      |
 | Extends | blank      |
 | Related Artifacts | GSON    |
@@ -395,7 +412,7 @@ As a care provider, I want to add comment records to my patients' problems
 As a patient, I want to add or edit problems and records while off the network, and have these changes synchronized once I regain connectivity.
 
 
-**Use Case 18: Add/Edit Record While Offline**
+**Use Case 19: Add/Edit Record While Offline**
 
 | Category      | Description   |
 | ------------- |-------------|
@@ -426,7 +443,7 @@ As a patient, I want the maximum number of photographs that can be attached to a
 As a sys admin, I want each photograph to be under 65536 bytes in size.
 
 
-**Use Case 19: Patient Adds Photos to Record**
+**Use Case 20: Patient Adds Photos to Record**
 
 
 | Category      | Description   |
@@ -448,7 +465,7 @@ As a sys admin, I want each photograph to be under 65536 bytes in size.
 As a patient or care provider, I want to view any attached photograph for a record.
 
 
-**Use Case 20: View Photo Attached to Record**
+**Use Case 21: View Photo Attached to Record**
 
 | Category      | Description   |
 | ------------- |-------------|
@@ -471,7 +488,7 @@ As a patient or care provider, I want to view any attached photograph for a reco
 As a patient, I want to specify a geo location on a map of a record.
 
 
-**Use Case 21: Add Geo Location to Record**
+**Use Case 22: Add Geo Location to Record**
 
 | Category      | Description   |
 | ------------- |-------------|
@@ -496,7 +513,7 @@ As a patient or provider, I want to view any geo location for a record, on a map
 As a patient or care provider, I want to see a map of all records for a patient (that have locations).
 
 
-**Use Case 22: View Record Geo Location**
+**Use Case 23: View Record Geo Location**
 
 | Category      | Description   |
 | ------------- |-------------|
@@ -527,7 +544,7 @@ As a patient, body locations are effectively a reference to a body-location phot
 As a patient, I should be able to have at least 2 body location pictures.
 
 
-**Use Case 23: Add Body Location**
+**Use Case 24: Add Body Location**
 
 | Category      | Description   |
 | ------------- |-------------|
@@ -552,7 +569,7 @@ As a patient, when I view a body location it should be a clear indicator of a po
 As a patient, when making a record I want to choose from available body locations to associate with a photo or a record.
 
 
-**Use Case 24: View Body Location (from Record)**
+**Use Case 25: View Body Location (from Record)**
 
 | Category      | Description   |
 | ------------- |-------------|
@@ -576,7 +593,7 @@ As a patient, I should be able to label body location photos.
 **US 11.09.01**
 As a patient, I want body-location photos stored locally on my device (and remotely) so that access to them is fast.
 
-**Use Case 25: Add Body Location Photos**
+**Use Case 26: Add Body Location Photos**
 
 | Category      | Description   |
 | ------------- |-------------|
@@ -594,7 +611,7 @@ As a patient, I want body-location photos stored locally on my device (and remot
 **US 11.07.01**
 As a patient, I should be able to remove body location photos.
 
-**Use Case 26: Remove Body Location Photos**
+**Use Case 27: Remove Body Location Photos**
 
 | Category      | Description   |
 | ------------- |-------------|
@@ -613,7 +630,7 @@ As a patient, I should be able to remove body location photos.
 
 As a sysadmin, I want to use a Free/Libre Open Source Software service-side tool such as Elasticsearch to host this application. No proprietary software for data-hosting.
 
-**Use Case 27: Allocate Server Storage**
+**Use Case 28: Allocate Server Storage**
 
 | Category      | Description   |
 | ------------- |-------------|
