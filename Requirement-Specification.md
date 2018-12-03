@@ -270,7 +270,7 @@ As a patient, I need to have a slideshow mode whereby photo records of a problem
 As a patient or care provider, I do not want to have to ever use a password, remember a password, or have to care about a password. If I need security tokens or anything like that it must be hidden from me.
 
 
-**Use Case XX: User Accesses App (previously logged in)**
+**Use Case 13: User Accesses App (previously logged in)**
 
 | Category      | Description   |
 | ------------- |-------------|
@@ -289,7 +289,7 @@ As a patient or care provider, I do not want to have to ever use a password, rem
 
 As a patient or care provider, when I use a new device I want to be able to use the same profile.
 
-**Use Case XX: User Accesses App (new device)**
+**Use Case 14: User Accesses App (new device)**
 
 | Category      | Description   |
 | ------------- |-------------|
@@ -311,7 +311,7 @@ As a patient, I want to be able to share a very short code, or something visuall
 **US 03.07.01**
 As a patient, I want to be able to share a very short code, or something visually scannable by a photo camera, with myself so I can enable a new device to browse as me.
 
-**Use Case XX: User adds an account**
+**Use Case 15: User adds an account**
 
 | Category      | Description   |
 | ------------- |-------------|
@@ -341,7 +341,7 @@ As a patient or care provider, I want to specify a set of keywords, and search f
 As a patient or care provider, I want to specify a set of keywords, and search for all problems or records that are near a particular body-location.
 
 
-**Use Case 13: Get Search Results**
+**Use Case 16: Get Search Results**
 
 | Category      | Description   |
 | ------------- |-------------|
@@ -355,10 +355,6 @@ As a patient or care provider, I want to specify a set of keywords, and search f
 | Includes | blank      |
 | Extends | blank      |
 | Related Artifacts | Elastic Search    |
-
-
-
-
 
 **US 06.01.01**
 
@@ -376,7 +372,7 @@ As a care provider, I want to want to browse my patients problems.
 
 As a care provider, I want to add comment records to my patients' problems
 
-**Use Case 14: Get Patients For Care Provider**
+**Use Case 17: Get Patients For Care Provider**
 
 
 | Category      | Description   |
@@ -399,7 +395,7 @@ As a care provider, I want to add comment records to my patients' problems
 As a patient, I want to add or edit problems and records while off the network, and have these changes synchronized once I regain connectivity.
 
 
-**Use Case 15: Add/Edit Record While Offline**
+**Use Case 18: Add/Edit Record While Offline**
 
 | Category      | Description   |
 | ------------- |-------------|
@@ -430,7 +426,7 @@ As a patient, I want the maximum number of photographs that can be attached to a
 As a sys admin, I want each photograph to be under 65536 bytes in size.
 
 
-**Use Case 16: Patient Adds Photos to Record**
+**Use Case 19: Patient Adds Photos to Record**
 
 
 | Category      | Description   |
@@ -452,7 +448,7 @@ As a sys admin, I want each photograph to be under 65536 bytes in size.
 As a patient or care provider, I want to view any attached photograph for a record.
 
 
-**Use Case 17: View Photo Attached to Record**
+**Use Case 20: View Photo Attached to Record**
 
 | Category      | Description   |
 | ------------- |-------------|
@@ -475,7 +471,7 @@ As a patient or care provider, I want to view any attached photograph for a reco
 As a patient, I want to specify a geo location on a map of a record.
 
 
-**Use Case 18: Add Geo Location to Record**
+**Use Case 21: Add Geo Location to Record**
 
 | Category      | Description   |
 | ------------- |-------------|
@@ -500,7 +496,7 @@ As a patient or provider, I want to view any geo location for a record, on a map
 As a patient or care provider, I want to see a map of all records for a patient (that have locations).
 
 
-**Use Case 19: View Record Geo Location**
+**Use Case 22: View Record Geo Location**
 
 | Category      | Description   |
 | ------------- |-------------|
@@ -531,7 +527,7 @@ As a patient, body locations are effectively a reference to a body-location phot
 As a patient, I should be able to have at least 2 body location pictures.
 
 
-**Use Case 20: Add Body Location**
+**Use Case 23: Add Body Location**
 
 | Category      | Description   |
 | ------------- |-------------|
@@ -556,7 +552,7 @@ As a patient, when I view a body location it should be a clear indicator of a po
 As a patient, when making a record I want to choose from available body locations to associate with a photo or a record.
 
 
-**Use Case 21: View Body Location (from Record)**
+**Use Case 24: View Body Location (from Record)**
 
 | Category      | Description   |
 | ------------- |-------------|
@@ -580,7 +576,7 @@ As a patient, I should be able to label body location photos.
 **US 11.09.01**
 As a patient, I want body-location photos stored locally on my device (and remotely) so that access to them is fast.
 
-**Use Case XX: Add Body Location Photos**
+**Use Case 25: Add Body Location Photos**
 
 | Category      | Description   |
 | ------------- |-------------|
@@ -598,7 +594,7 @@ As a patient, I want body-location photos stored locally on my device (and remot
 **US 11.07.01**
 As a patient, I should be able to remove body location photos.
 
-**Use Case XX: Remove Body Location Photos**
+**Use Case 26: Remove Body Location Photos**
 
 | Category      | Description   |
 | ------------- |-------------|
@@ -617,7 +613,7 @@ As a patient, I should be able to remove body location photos.
 
 As a sysadmin, I want to use a Free/Libre Open Source Software service-side tool such as Elasticsearch to host this application. No proprietary software for data-hosting.
 
-**Use Case XX: Allocate Server Storage**
+**Use Case 27: Allocate Server Storage**
 
 | Category      | Description   |
 | ------------- |-------------|
