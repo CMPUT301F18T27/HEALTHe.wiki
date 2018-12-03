@@ -96,8 +96,14 @@ Note: Only implement offline abilities of problems. Records will be handled in p
 * **US 08.01.01** As a patient, I want to add or edit problems and records while off the network, and have these changes synchronized once I regain connectivity
 
 ## Login And Accounts
-**Use Case 16: New Requests For Login/Account**
+**Use Case 16: Allowing the user to remain logged in**
 * **US 03.04.01** As a patient or care provider, I do not want to have to ever use a password, remember a password, or have to care about a password. If I need security tokens or anything like that it must be hidden from me.
+
+**Use Case 17: Allow the user to same profile on another device**
 * **US 03.05.01** As a patient or care provider, when I use a new device I want to be able to use the same profile.
+
+**Use Case 17: Allow the care provider to add a user via QR code**
 * **US 03.06.01** As a patient, I want to be able to share a very short code, or something visually scannable by a photo camera, with a care provider so they can add my profile.
+
+**Use Case 17: Allow the user to log in on a different device via QR code**
 * **US 03.07.01** As a patient, I want to be able to share a very short code, or something visually scannable by a photo camera, with myself so I can enable a new device to browse as me.
