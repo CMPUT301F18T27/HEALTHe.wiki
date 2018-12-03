@@ -10,6 +10,7 @@ As a patient, I want the maximum length of the task title to be at least 30 char
 
 As a patient, I want the maximum length of the task description to be at least 300 characters.
 
+
 **Use Case 1: Patient Adds a Problem**
 
 | Category      | Description   |
@@ -264,6 +265,67 @@ As a patient, I need to have a slideshow mode whereby photo records of a problem
 | Extends |  |
 | Related Artifacts | ElasticSearch User Index|
 
+**US 03.04.01**
+
+As a patient or care provider, I do not want to have to ever use a password, remember a password, or have to care about a password. If I need security tokens or anything like that it must be hidden from me.
+
+
+**Use Case XX: User Accesses App (previously logged in)**
+
+| Category      | Description   |
+| ------------- |-------------|
+| Participating Actors| Patient/Care Provider |
+| Goal      | To allow consistent/easy access to the system  |
+| Trigger | Patient or care provider accesses application |
+| Precondition| Patient or Care provider has registered an account and logged in |
+| Postcondition | The care provider or patient may access everything allowed to them.|
+| Flow | 1. Application is opened <br/>2. care provider or patient is logged in <br/>3. System updates the user's device with their related details from server|
+| Exception | 2.1 User account has been deleted<br/>2.1.1 System warns user account does not exist<br/>3.1 System returns to login screen.   |
+| Includes |      |
+| Extends |       |
+| Related Artifacts |    |
+
+**US 03.05.01**
+
+As a patient or care provider, when I use a new device I want to be able to use the same profile.
+
+**Use Case XX: User Accesses App (new device)**
+
+| Category      | Description   |
+| ------------- |-------------|
+| Participating Actors| Patient/Care Provider |
+| Goal      | To allow consistent access from new devices |
+| Trigger | Patient or care provider accesses application from new device|
+| Precondition| Patient or Care provider has registered an account previously |
+| Postcondition | The care provider or patient may access everything allowed to them, regardless of the device they are accessing from. |
+| Flow | 1. Application is opened <br/>2. care provider or patient logs in <br/>3. System updates the user's device with their related details from server|
+| Exception | 2.1 User account has been deleted<br/>2.1.1 System warns user account does not exist<br/>3.1 System returns to login screen.   |
+| Includes |      |
+| Extends |       |
+| Related Artifacts |    |
+
+**US 03.06.01**
+
+As a patient, I want to be able to share a very short code, or something visually scannable by a photo camera, with a care provider so they can add my profile.
+
+**US 03.07.01**
+As a patient, I want to be able to share a very short code, or something visually scannable by a photo camera, with myself so I can enable a new device to browse as me.
+
+**Use Case XX: User adds an account**
+
+| Category      | Description   |
+| ------------- |-------------|
+| Participating Actors| Patient/Care Provider |
+| Goal      | Allow easily adding new accounts |
+| Trigger | Patient selects add account from QR code or Care Provider selects add patient|
+| Precondition| Targeted account has been created previously |
+| Postcondition | Patients are logged in if they are the requester, Patients are added if Care Provider's are the requester |
+| Flow | 1. Add profile selected <br/>2. QR code scanner prompted <br/>3. System searches for corresponding user and returns the requested user to the requesting user |
+| Exception | 2.1 User account has been deleted<br/>2.1.1 System warns user account does not exist.  |
+| Includes |      |
+| Extends |       |
+| Related Artifacts |    |
+
 **US 04.01.01**
 
 As a patient or care provider, I want to specify a set of keywords, and search for all problems or records that contains all the keywords
@@ -489,8 +551,12 @@ As a patient, I should be able to have at least 2 body location pictures.
 
 As a patient, when I view a body location it should be a clear indicator of a point on a body-location picture.
 
+**US 11.05.01**
 
-**Use Case 21: View Body Location**
+As a patient, when making a record I want to choose from available body locations to associate with a photo or a record.
+
+
+**Use Case 21: View Body Location (from Record)**
 
 | Category      | Description   |
 | ------------- |-------------|
@@ -504,4 +570,65 @@ As a patient, when I view a body location it should be a clear indicator of a po
 | Includes | blank      |
 | Extends | Patient or Care Provider views records    |
 | Related Artifacts | blank  |
+
+**US 11.06.01**
+As a patient, I should be able to add body location photos.
+
+**US 11.08.01**
+As a patient, I should be able to label body location photos.
+
+**US 11.09.01**
+As a patient, I want body-location photos stored locally on my device (and remotely) so that access to them is fast.
+
+**Use Case XX: Add Body Location Photos**
+
+| Category      | Description   |
+| ------------- |-------------|
+| Participating Actors| Patient |
+| Goal      | Allow Patient to view body location pictures and add new ones |
+| Trigger | Patient selects view body location (from main menu)|
+| Precondition| The patient is logged in |
+| Postcondition | All previously taken body location photos by the patient are shown, added photo is shown, photo saved locally and on server |
+| Flow | 1. Patient selects "+" (add photo button)<br/>2. System prompts patient to take a photo <br/>3. When photo is confirmed, patient is prompted for a title |
+| Exception |2.1 Patient does not add a title <br/>2.2 Photo is not saved |
+| Includes |     |
+| Extends |     |
+| Related Artifacts | LocalFileController, ElasticSearchController  |
+
+**US 11.07.01**
+As a patient, I should be able to remove body location photos.
+
+**Use Case XX: Remove Body Location Photos**
+
+| Category      | Description   |
+| ------------- |-------------|
+| Participating Actors| Patient |
+| Goal      | Allow Patient to view body location pictures and delete unwanted ones |
+| Trigger | Patient selects delete |
+| Precondition| Body location photo is selected |
+| Postcondition | Chosen photo is deleted  |
+| Flow | 1. Patient selects body location photo<br/>2. System prompts patient to add title or delete <br/>3. Patient selects delete |
+| Exception | |
+| Includes |     |
+| Extends |     |
+| Related Artifacts | LocalFileController, ElasticSearchController |
+
+**US 12.01.01**
+
+As a sysadmin, I want to use a Free/Libre Open Source Software service-side tool such as Elasticsearch to host this application. No proprietary software for data-hosting.
+
+**Use Case XX: Allocate Server Storage**
+
+| Category      | Description   |
+| ------------- |-------------|
+| Participating Actors| sysadmin |
+| Goal      | Ensure system complies hosting requirements |
+| Trigger | sysadmin allocates server space |
+| Precondition| server is operational |
+| Postcondition | server space is allocated |
+| Flow | 1. sysadmin creates new server <br/>2. sysadmin provides address to server for application |
+| Exception | |
+| Includes |     |
+| Extends |     |
+| Related Artifacts |  |
 ***
