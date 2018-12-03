@@ -127,4 +127,4 @@ Note: Only implement offline abilities of problems. Records will be handled in p
 
 ## WOW FACTOR
 **Use Case 31: Add a wow factor**
-Added heart rate sensor that allows heart rate data to be obtained
+Added the ability to read a heart rate sensor that allows heart rate data to be obtained
