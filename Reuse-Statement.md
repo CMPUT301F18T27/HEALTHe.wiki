@@ -9,3 +9,7 @@ We have made use of the following external sources:
   * used for creating QR codes
 * Barcode-Reader (Apache License 2.0) - Found at: https://github.com/avaneeshkumarmaurya/Barcode-Reader
   * used for reading QR codes
+* Play-services (Google) - Found at: https://github.com/google/play-services-plugins
+ * used for QR codes and mapping
+* Robotium - Found at: https://github.com/RobotiumTech/robotium
+ * used for testing
