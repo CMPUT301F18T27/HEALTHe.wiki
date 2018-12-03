@@ -5,15 +5,15 @@
 [Fullsize image](https://raw.githubusercontent.com/CMPUT301F18T27/HEALTHe/master/doc/UML.png)
 
 
-## UML - Activity
+## UML - Activity/Controller
 
-[[https://github.com/CMPUT301F18T27/HEALTHe/blob/master/doc/UML(Activity).png]]
+[[https://raw.githubusercontent.com/CMPUT301F18T27/HEALTHe/master/doc/CONTROLLER-UI(release).png]]
 
-[Fullsize image](https://raw.githubusercontent.com/CMPUT301F18T27/HEALTHe/master/doc/UML(Activity).png)
+[Fullsize image](https://raw.githubusercontent.com/CMPUT301F18T27/HEALTHe/master/doc/CONTROLLER-UI(release).png)
 
 
 ## UML - Model
 
-[[https://github.com/CMPUT301F18T27/HEALTHe/blob/master/doc/UML(Model).png]]
+[[https://raw.githubusercontent.com/CMPUT301F18T27/HEALTHe/master/doc/MODEL(release2).png]]
 
-[Fullsize image](https://raw.githubusercontent.com/CMPUT301F18T27/HEALTHe/master/doc/UML(Model).png)
+[Fullsize image](https://raw.githubusercontent.com/CMPUT301F18T27/HEALTHe/master/doc/MODEL(release2).png)
