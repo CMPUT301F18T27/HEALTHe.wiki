@@ -1,8 +1,8 @@
 ## UML - Project
 
-[[https://github.com/CMPUT301F18T27/HEALTHe/blob/master/doc/UML.png]]
+[[https://raw.githubusercontent.com/CMPUT301F18T27/HEALTHe/master/doc/full_uml(release).png]]
 
-[Fullsize image](https://raw.githubusercontent.com/CMPUT301F18T27/HEALTHe/master/doc/UML.png)
+[Fullsize image](https://raw.githubusercontent.com/CMPUT301F18T27/HEALTHe/master/doc/full_uml(release).png)
 
 
 ## UML - Activity/Controller
