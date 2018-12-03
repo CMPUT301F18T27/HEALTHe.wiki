@@ -644,4 +644,19 @@ As a sysadmin, I want to use a Free/Libre Open Source Software service-side tool
 | Includes |     |
 | Extends |     |
 | Related Artifacts |  |
+
+**Use Case 29: Add Heart-rate Measure to Record (Bonus feature)**
+
+| Category      | Description   |
+| ------------- |-------------|
+| Participating Actors| Patient |
+| Goal      | Allow Patient to Record Heart-rate to supplement Record information |
+| Trigger | Patients selects "Add Heart-rate" |
+| Precondition | Patient is viewing a Record and device allows monitoring heart-rate |
+| Postcondition |  |
+| Flow | 1. Patient selects "add heart-rate" <br/>2. Patient uses finger to input heart-rate on sensor. <br/>3. Record is update with heart-rate reading returned |
+| Exception | 1.1 No heart-rate sensor. <br/> 1.2 Patient is informed that there is no heart-rate sensor. <br/> 1.3 Patient is returned to the Record screen. |
+| Includes |  Record  |
+| Extends |     |
+| Related Artifacts |  |
 ***
