@@ -181,7 +181,7 @@ As a patient, I want some method of helping me take consistent photos, so that w
 | Trigger | Patient opens the camera portion of the app to take a progression photo |
 | Precondition| Patient must have at least one (or more) problem to add records to|
 | Postcondition | Patient receives help for taking photos|
-| Flow | 1. Patient opens the camera portion of the app to take a progression photo <br/> 2. Application displays instructions on how to take consistent photos overlayed on the camera<br/> 3. Patient takes the photo <br/> 4. Application prompts patient to confirm photo <br/> 5. Patient confirms <br/> 6. Application saves photo in database with a coresponfing timestamp to track progression.
+| Flow | 1. Patient opens the camera portion of the app to take a progression photo <br/> 2. Application displays instructions on how to take consistent photos overlayed on the camera<br/> 3. Patient takes the photo <br/> 4. Application prompts patient to confirm photo <br/> 5. Patient confirms <br/> 6. Application saves photo in database with a corresponding timestamp to track progression.
 | Exception | 4.1  Patient cancels and photo is not added <br/> 6.1 Application does not save photo in database <br/> 
 | Includes | blank      |
 | Extends | Use Case :  Patient or Care Provider views records      |
