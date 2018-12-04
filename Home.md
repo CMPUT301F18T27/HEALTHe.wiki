@@ -1,5 +1,9 @@
-Welcome to the HEALTHe wiki!
+HEALTHe promotional video.
+
 [![HEALTHe](https://raw.githubusercontent.com/CMPUT301F18T27/HEALTHe/master/doc/logo-play.png)](https://www.youtube.com/watch?v=9nRFYQi3URY)
+
+Welcome to the HEALTHe wiki!
+
 ## Reference Documentation
 1. [Project Problem Description](https://eclass.srv.ualberta.ca/mod/page/view.php?id=3186790)
 2. [User Stories](https://github.com/CMPUT301F18T27/HEALTHe/wiki/User-Stories)
